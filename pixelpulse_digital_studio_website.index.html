@@ -1,0 +1,1578 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PixelPulse | High-Converting Websites & Viral Reels for Growing Brands</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+          colors: {
+            pulse: {
+              950: '#050816',
+              900: '#0B1120',
+              800: '#151E32',
+            },
+            wa: {
+              500: '#25D366',
+              600: '#1EBE5D',
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Custom Range Slider Styling */
+    input[type="range"] {
+      -webkit-appearance: none;
+      appearance: none;
+      background: transparent;
+      cursor: pointer;
+    }
+    input[type="range"]::-webkit-slider-runnable-track {
+      height: 8px;
+      border-radius: 9999px;
+      background: #e2e8f0;
+    }
+    input[type="range"]::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      height: 22px;
+      width: 22px;
+      border-radius: 9999px;
+      background: #6366f1;
+      border: 3px solid #ffffff;
+      box-shadow: 0 2px 10px rgba(99, 102, 241, 0.45);
+      margin-top: -7px;
+      transition: transform 0.15s ease;
+    }
+    input[type="range"]::-webkit-slider-thumb:hover {
+      transform: scale(1.15);
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 font-sans antialiased selection:bg-indigo-600 selection:text-white">
+
+  <!-- =====================================================================
+       1. STICKY NAVIGATION BAR WITH PIXELPULSE GEOMETRIC SVG LOGO
+       ===================================================================== -->
+  <header class="sticky top-0 z-40 bg-pulse-950/90 backdrop-blur-md border-b border-slate-800/80">
+    <div class="max-w-6xl mx-auto px-4 py-3.5 flex items-center justify-between gap-4">
+      <!-- PixelPulse Geometric Brand Logo -->
+      <a href="#" class="flex items-center gap-2.5 group">
+        <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-indigo-500 via-indigo-600 to-emerald-400 p-[1.5px] shadow-lg shadow-indigo-500/25 group-hover:scale-105 transition">
+          <div class="w-full h-full bg-pulse-950 rounded-[10px] flex items-center justify-center">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none">
+              <rect x="3" y="3" width="7" height="7" rx="1.8" fill="#6366F1"/>
+              <rect x="14" y="3" width="7" height="7" rx="1.8" fill="#34D399"/>
+              <rect x="3" y="14" width="7" height="7" rx="1.8" fill="#818CF8" fill-opacity="0.7"/>
+              <path d="M13 17.5H15.2L16.8 14L18.4 20L19.8 17.5H21.5" stroke="#34D399" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+        </div>
+        <div>
+          <span class="agency-name font-display font-extrabold text-base sm:text-lg text-white tracking-tight block leading-none">
+            Pixel<span class="text-emerald-400">Pulse</span>
+          </span>
+          <span class="text-[11px] text-indigo-300 font-medium block mt-0.5">
+            Websites & Viral Reels
+          </span>
+        </div>
+      </a>
+
+      <!-- Smooth-Scroll Links -->
+      <nav class="hidden md:flex items-center gap-7 text-xs font-semibold text-slate-300">
+        <a href="#demo" class="hover:text-emerald-400 transition">Live Demo</a>
+        <a href="#roi" class="hover:text-emerald-400 transition">ROI Calculator</a>
+        <a href="#pricing" class="hover:text-emerald-400 transition">Pricing</a>
+        <a href="#contact" class="hover:text-emerald-400 transition">Contact</a>
+      </nav>
+
+      <!-- Book Free Demo CTA -->
+      <a
+        href="#contact"
+        class="inline-flex items-center gap-2 bg-gradient-to-r from-indigo-500 to-emerald-500 hover:from-indigo-400 hover:to-emerald-400 text-pulse-950 font-extrabold text-xs sm:text-sm px-4 py-2.5 rounded-xl shadow-lg shadow-indigo-500/25 transition shrink-0"
+      >
+        <span>Book Free Demo</span>
+        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M5 12h14M13 5l7 7-7 7"/>
+        </svg>
+      </a>
+    </div>
+  </header>
+
+  <!-- =====================================================================
+       2. HERO SECTION (DARK-SLATE / DEEP-NAVY + INDIGO & EMERALD GLOW)
+       ===================================================================== -->
+  <section class="relative overflow-hidden bg-pulse-900 text-white">
+    <!-- Ambient Studio Glows -->
+    <div class="pointer-events-none absolute -top-28 left-1/4 w-[28rem] h-[28rem] bg-indigo-600/25 blur-[130px] rounded-full"></div>
+    <div class="pointer-events-none absolute bottom-0 right-1/4 w-96 h-96 bg-emerald-500/15 blur-[120px] rounded-full"></div>
+
+    <div class="max-w-6xl mx-auto px-4 pt-12 pb-16 sm:pt-20 sm:pb-24 relative z-10 text-center">
+      <!-- Location Badge -->
+      <div class="inline-flex items-center gap-2 bg-pulse-800/90 border border-indigo-500/30 rounded-full px-4 py-1.5 mb-6">
+        <span class="relative flex h-2.5 w-2.5">
+          <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+          <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-400"></span>
+        </span>
+        <span class="agency-city text-xs font-semibold text-slate-200">
+          Ahmedabad • Serving Brands Across India
+        </span>
+      </div>
+
+      <!-- Punchy Headline -->
+      <h1 class="font-display font-extrabold text-3xl sm:text-5xl lg:text-6xl tracking-tight leading-[1.08] max-w-4xl mx-auto">
+        High-Converting Websites &
+        <span class="text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 via-sky-300 to-emerald-400">
+          Viral Reels for Growing Brands
+        </span>
+      </h1>
+
+      <!-- Subheadline -->
+      <p class="mt-5 text-sm sm:text-lg text-slate-300 max-w-2xl mx-auto leading-relaxed">
+        We craft blazing-fast, mobile-first booking sites and scroll-stopping 15-second Reels for <strong class="text-white">sports turfs, fitness gyms, cafes, salons, and modern brands</strong>—turning views into instant WhatsApp customers with zero commission.
+      </p>
+
+      <!-- Primary & Secondary CTAs -->
+      <div class="mt-8 flex flex-col sm:flex-row items-center justify-center gap-3.5">
+        <a
+          href="#demo"
+          class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-emerald-400 hover:bg-emerald-300 text-pulse-950 font-extrabold text-sm px-7 py-3.5 rounded-xl shadow-lg shadow-emerald-500/25 transition active:scale-[0.98]"
+        >
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/>
+          </svg>
+          <span>Test Your Website Live</span>
+        </a>
+        <a
+          id="heroWaCta"
+          href="https://wa.me/919773201544?text=Hi%20PixelPulse!%20I%20want%20a%20free%20website%20%26%20Reel%20demo%20for%20my%20brand."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-pulse-800 hover:bg-slate-800 border border-indigo-500/40 text-white font-semibold text-sm px-7 py-3.5 rounded-xl transition active:scale-[0.98]"
+        >
+          <svg class="w-4 h-4 text-wa-500" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.391c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.078c-.25.703-1.438 1.344-2 1.422-.516.078-1.172.109-1.906-.125-.453-.141-1.031-.328-1.766-.656-3.094-1.344-5.109-4.484-5.266-4.688-.156-.203-1.266-1.688-1.266-3.219 0-1.531.797-2.281 1.078-2.594.281-.313.625-.391.828-.391.203 0 .406 0 .594.016.188.016.438-.078.688.531.25.609.859 2.094.938 2.25.078.156.125.344.031.547-.094.203-.156.344-.313.516-.156.172-.328.391-.469.516-.156.156-.328.328-.141.641.188.313.844 1.391 1.813 2.25 1.25 1.109 2.297 1.453 2.609 1.609.313.156.5.141.688-.078.188-.219.797-.922 1.016-1.234.219-.313.438-.266.734-.156.297.109 1.875.891 2.203 1.047.328.156.547.234.625.375.078.141.078.813-.172 1.516z"/>
+          </svg>
+          <span>WhatsApp Directly</span>
+        </a>
+      </div>
+
+      <!-- Trust Metrics -->
+      <div class="mt-12 grid grid-cols-1 sm:grid-cols-3 gap-4 max-w-3xl mx-auto">
+        <div class="bg-pulse-800/75 border border-slate-700/80 rounded-2xl p-4 text-center">
+          <div class="font-display font-extrabold text-2xl sm:text-3xl text-emerald-400">
+            <span class="stat-counter" data-target="48">0</span>-Hr
+          </div>
+          <div class="text-xs font-bold text-white mt-1">48-Hr Launch</div>
+          <div class="text-[11px] text-slate-400">From concept to live link</div>
+        </div>
+        <div class="bg-pulse-800/75 border border-slate-700/80 rounded-2xl p-4 text-center">
+          <div class="font-display font-extrabold text-2xl sm:text-3xl text-indigo-400">
+            ₹<span class="stat-counter" data-target="0">0</span>
+          </div>
+          <div class="text-xs font-bold text-white mt-1">₹0 Hidden Hosting Fees</div>
+          <div class="text-[11px] text-slate-400">Transparent one-time or rent</div>
+        </div>
+        <div class="bg-pulse-800/75 border border-slate-700/80 rounded-2xl p-4 text-center">
+          <div class="font-display font-extrabold text-2xl sm:text-3xl text-emerald-400">
+            <span class="stat-counter" data-target="100">0</span>%
+          </div>
+          <div class="text-xs font-bold text-white mt-1">Mobile-First Design</div>
+          <div class="text-[11px] text-slate-400">Engineered for 1-tap leads</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       3. INTERACTIVE LIVE PHONE SIMULATOR ("TEST YOUR OWN WEBSITE RIGHT NOW")
+       ===================================================================== -->
+  <section id="demo" class="max-w-6xl mx-auto px-4 py-16 scroll-mt-16">
+    <div class="text-center max-w-2xl mx-auto mb-10">
+      <span class="inline-block text-xs font-bold uppercase tracking-wider text-indigo-700 bg-indigo-100 px-3 py-1 rounded-full">
+        Interactive Live Phone Simulator
+      </span>
+      <h2 class="font-display font-extrabold text-2xl sm:text-4xl text-pulse-900 mt-3">
+        Test Your Own Website Right Now
+      </h2>
+      <p class="text-sm text-slate-600 mt-2">
+        Type your brand name below, switch industries, and interact with the working mobile app inside the iPhone frame.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+      <!-- Left Controls (7 Cols) -->
+      <div class="lg:col-span-7 bg-white border border-slate-200 rounded-3xl p-6 sm:p-8 shadow-sm space-y-6">
+        <!-- Business Name Input -->
+        <div>
+          <label for="simBizName" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-2">
+            1. Enter Your Business / Brand Name
+          </label>
+          <div class="relative">
+            <input
+              type="text"
+              id="simBizName"
+              value="Ace Turf Arena"
+              oninput="handleSimNameInput()"
+              placeholder="e.g. Ace Turf Arena, Iron Pulse Gym, Bean & Brew"
+              class="w-full bg-slate-50 border-2 border-slate-200 focus:border-indigo-500 focus:bg-white rounded-2xl px-4 py-3.5 text-base font-semibold text-pulse-900 outline-none transition"
+            />
+            <span class="absolute right-3.5 top-1/2 -translate-y-1/2 text-[11px] font-bold text-indigo-600 bg-indigo-50 px-2.5 py-1 rounded-lg">
+              Live Sync
+            </span>
+          </div>
+        </div>
+
+        <!-- 3 Niche Tabs -->
+        <div>
+          <span class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-2.5">
+            2. Choose Your Industry Demo
+          </span>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5" id="simTabs">
+            <button
+              type="button"
+              onclick="switchSimTab('turf', this)"
+              class="sim-tab-btn px-4 py-3 rounded-2xl text-xs sm:text-sm font-bold bg-indigo-600 text-white shadow-md shadow-indigo-500/25 transition cursor-pointer flex items-center justify-center gap-2"
+            >
+              <span>🏏</span><span>Sports Turf</span>
+            </button>
+            <button
+              type="button"
+              onclick="switchSimTab('gym', this)"
+              class="sim-tab-btn px-4 py-3 rounded-2xl text-xs sm:text-sm font-semibold bg-slate-100 hover:bg-slate-200 text-slate-700 transition cursor-pointer flex items-center justify-center gap-2"
+            >
+              <span>🏋️</span><span>Fitness Gym</span>
+            </button>
+            <button
+              type="button"
+              onclick="switchSimTab('cafe', this)"
+              class="sim-tab-btn px-4 py-3 rounded-2xl text-xs sm:text-sm font-semibold bg-slate-100 hover:bg-slate-200 text-slate-700 transition cursor-pointer flex items-center justify-center gap-2"
+            >
+              <span>☕</span><span>Cafe & Food</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Dynamic Niche Benefits -->
+        <div id="simBenefitCard" class="bg-slate-50 border border-slate-200 rounded-2xl p-5 space-y-3">
+          <!-- Populated by JS -->
+        </div>
+
+        <div class="flex flex-wrap items-center justify-between gap-3 pt-2 border-t border-slate-100">
+          <p class="text-xs text-slate-500">
+            We customize your real colors, photos, pricing & WhatsApp flow in 48 hours.
+          </p>
+          <button
+            type="button"
+            onclick="transferSimToQuote()"
+            class="inline-flex items-center gap-1.5 text-xs font-bold text-indigo-700 hover:text-indigo-800 bg-indigo-50 hover:bg-indigo-100 px-3.5 py-2 rounded-xl transition cursor-pointer"
+          >
+            <span>Build This For My Brand</span>
+            <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Right iPhone Simulator Frame (5 Cols) -->
+      <div class="lg:col-span-5">
+        <div class="bg-pulse-950 rounded-[2.6rem] p-3.5 shadow-2xl border-4 border-slate-800 max-w-sm mx-auto ring-1 ring-indigo-500/20">
+          <!-- iPhone Dynamic Island Notch -->
+          <div class="w-24 h-5 bg-black rounded-full mx-auto mb-3 flex items-center justify-end px-2">
+            <span class="w-2 h-2 rounded-full bg-indigo-900"></span>
+          </div>
+
+          <!-- Phone Screen Container -->
+          <div id="phoneScreen" class="bg-pulse-900 rounded-[1.9rem] p-4 border border-slate-800 text-white min-h-[490px] flex flex-col justify-between relative overflow-hidden">
+            <!-- Rendered dynamically by JS -->
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       4. INTERACTIVE ROI & PAYBACK CALCULATOR
+       ===================================================================== -->
+  <section id="roi" class="bg-white border-y border-slate-200 py-16 scroll-mt-16">
+    <div class="max-w-5xl mx-auto px-4">
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <span class="inline-block text-xs font-bold uppercase tracking-wider text-emerald-700 bg-emerald-100 px-3 py-1 rounded-full">
+          ROI & Payback Calculator
+        </span>
+        <h2 class="font-display font-extrabold text-2xl sm:text-4xl text-pulse-900 mt-3">
+          See How Fast Your Website Pays For Itself
+        </h2>
+        <p class="text-sm text-slate-600 mt-2">
+          Slide the controls to estimate your extra monthly and yearly revenue from a PixelPulse website + Reel funnel.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+        <!-- Sliders Card -->
+        <div class="lg:col-span-7 bg-slate-50 border border-slate-200 rounded-3xl p-6 sm:p-8 space-y-7">
+          <!-- Slider 1: Average Customer Spend -->
+          <div>
+            <div class="flex items-center justify-between mb-2">
+              <label for="roiSpendSlider" class="text-sm font-bold text-pulse-900">
+                Average Customer Spend (₹)
+              </label>
+              <span class="font-display font-extrabold text-lg text-indigo-600 bg-indigo-50 border border-indigo-200 px-3 py-0.5 rounded-xl">
+                ₹<span id="roiSpendVal">1,500</span>
+              </span>
+            </div>
+            <input type="range" id="roiSpendSlider" min="500" max="5000" value="1500" step="100" oninput="updateRoiCalculator()" class="w-full" />
+            <div class="flex justify-between text-[11px] text-slate-400 mt-1">
+              <span>₹500</span>
+              <span>₹2,500</span>
+              <span>₹5,000</span>
+            </div>
+          </div>
+
+          <!-- Slider 2: Extra Customers per Week -->
+          <div>
+            <div class="flex items-center justify-between mb-2">
+              <label for="roiWeeklySlider" class="text-sm font-bold text-pulse-900">
+                Extra Customers per Week from Website & Reels
+              </label>
+              <span class="font-display font-extrabold text-lg text-emerald-700 bg-emerald-50 border border-emerald-200 px-3 py-0.5 rounded-xl">
+                <span id="roiWeeklyVal">5</span> / week
+              </span>
+            </div>
+            <input type="range" id="roiWeeklySlider" min="1" max="25" value="5" step="1" oninput="updateRoiCalculator()" class="w-full" />
+            <div class="flex justify-between text-[11px] text-slate-400 mt-1">
+              <span>1 / wk</span>
+              <span>12 / wk</span>
+              <span>25 / wk</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Live Result Card -->
+        <div class="lg:col-span-5 bg-pulse-900 text-white rounded-3xl p-6 sm:p-8 shadow-xl border border-indigo-500/20 space-y-5">
+          <div>
+            <span class="text-xs font-semibold uppercase tracking-wider text-slate-400">Projected Monthly Extra Revenue</span>
+            <div class="font-display font-extrabold text-3xl sm:text-4xl text-emerald-400 mt-1">
+              ₹<span id="roiMonthlyOut">30,000</span>
+            </div>
+          </div>
+
+          <div class="pt-4 border-t border-slate-800">
+            <span class="text-xs font-semibold uppercase tracking-wider text-slate-400">Yearly Revenue Boost</span>
+            <div class="font-display font-extrabold text-2xl text-indigo-300 mt-1">
+              ₹<span id="roiYearlyOut">3,60,000</span>
+            </div>
+          </div>
+
+          <!-- Payback Badge -->
+          <div class="bg-indigo-500/15 border border-indigo-400/40 rounded-2xl p-4 flex items-center gap-3">
+            <div class="w-10 h-10 rounded-xl bg-emerald-400 text-pulse-950 flex items-center justify-center font-bold shrink-0">
+              ⚡
+            </div>
+            <div class="text-xs sm:text-sm text-slate-100 leading-snug">
+              Pays for itself in
+              <strong class="text-emerald-400 text-base block sm:inline"><span id="roiPaybackDays">8</span> days!</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       5. INTERACTIVE PRICING & CUSTOM PACKAGE BUILDER
+       ===================================================================== -->
+  <section id="pricing" class="max-w-6xl mx-auto px-4 py-16 scroll-mt-16">
+    <div class="text-center max-w-2xl mx-auto">
+      <span class="inline-block text-xs font-bold uppercase tracking-wider text-indigo-700 bg-indigo-100 px-3 py-1 rounded-full">
+        Transparent Packages
+      </span>
+      <h2 class="font-display font-extrabold text-2xl sm:text-4xl text-pulse-900 mt-3">
+        Own It Outright or Start on Monthly Rent
+      </h2>
+      <p class="text-sm text-slate-600 mt-2">
+        Pick a base plan and tap any add-ons below to build your exact custom package.
+      </p>
+
+      <!-- Buyout vs Rent Toggle Switch -->
+      <div class="mt-7 inline-flex items-center bg-slate-200/80 p-1.5 rounded-2xl">
+        <button
+          type="button"
+          id="btnModeBuyout"
+          onclick="setPricingMode('buyout')"
+          class="px-4 sm:px-6 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-indigo-600 text-white shadow transition cursor-pointer"
+        >
+          Full Ownership (One-Time Buyout)
+        </button>
+        <button
+          type="button"
+          id="btnModeRent"
+          onclick="setPricingMode('rent')"
+          class="px-4 sm:px-6 py-2.5 rounded-xl text-xs sm:text-sm font-semibold text-slate-700 hover:text-pulse-900 transition cursor-pointer"
+        >
+          At Rent (Monthly Subscription)
+        </button>
+      </div>
+    </div>
+
+    <!-- 2 Clear Plan Cards (Starter Launch vs Growth Pro) -->
+    <div id="pricingCardsGrid" class="mt-10 grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto">
+      <!-- Populated dynamically by JS -->
+    </div>
+
+    <!-- Clickable Add-On Chips + Live Estimated Package Bar -->
+    <div class="mt-8 max-w-4xl mx-auto bg-white border border-slate-200 rounded-3xl p-6 shadow-sm">
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-4 border-b border-slate-100">
+        <div>
+          <h3 class="font-display font-bold text-base sm:text-lg text-pulse-900">
+            Power Add-Ons (Tap to Add to Your Package)
+          </h3>
+          <p class="text-xs text-slate-500">Everything you pick here syncs straight into your WhatsApp quote below.</p>
+        </div>
+        <div class="bg-pulse-900 text-white px-5 py-3 rounded-2xl flex items-center gap-3 self-start md:self-auto border border-indigo-500/30">
+          <span class="text-xs text-slate-300">Your Estimated Package:</span>
+          <span id="liveEstimateBadge" class="font-display font-extrabold text-lg text-emerald-400">₹15,000</span>
+        </div>
+      </div>
+
+      <div class="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-3" id="addonsContainer">
+        <!-- Populated by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       6. DIRECT FOUNDER CONTACT CARDS & INSTANT WHATSAPP QUOTE BUILDER
+       ===================================================================== -->
+  <section id="contact" class="bg-slate-100 border-t border-slate-200 py-16 scroll-mt-16">
+    <div class="max-w-6xl mx-auto px-4">
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <span class="inline-block text-xs font-bold uppercase tracking-wider text-emerald-700 bg-emerald-100 px-3 py-1 rounded-full">
+          Direct Co-Founder Access
+        </span>
+        <h2 class="font-display font-extrabold text-2xl sm:text-4xl text-pulse-900 mt-3">
+          Send Your Custom Quote or Call Us Directly
+        </h2>
+        <p class="text-sm text-slate-600 mt-2">
+          Talk directly to <strong class="text-pulse-900">Harsh</strong> or <strong class="text-pulse-900">Dev</strong>—zero middlemen, fast responses.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <!-- Left 7 Cols: Interactive Quote Form -->
+        <div class="lg:col-span-7 bg-white border border-slate-200 rounded-3xl p-6 sm:p-8 shadow-sm space-y-5">
+          <h3 class="font-display font-bold text-xl text-pulse-900">Instant WhatsApp Quote Builder</h3>
+
+          <!-- Visitor Name & Business Name -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label for="qVisitorName" class="block text-xs font-bold text-slate-700 mb-1.5">Your Name *</label>
+              <input
+                type="text"
+                id="qVisitorName"
+                placeholder="e.g. Rahul Patel"
+                oninput="updateQuoteUI()"
+                class="w-full bg-slate-50 border border-slate-300 focus:border-indigo-500 focus:bg-white rounded-xl px-4 py-3 text-sm text-pulse-900 outline-none transition"
+              />
+            </div>
+            <div>
+              <label for="qBizName" class="block text-xs font-bold text-slate-700 mb-1.5">Business Name *</label>
+              <input
+                type="text"
+                id="qBizName"
+                placeholder="e.g. Ace Turf Arena"
+                oninput="updateQuoteUI()"
+                class="w-full bg-slate-50 border border-slate-300 focus:border-indigo-500 focus:bg-white rounded-xl px-4 py-3 text-sm text-pulse-900 outline-none transition"
+              />
+            </div>
+          </div>
+
+          <!-- Business Category Pills -->
+          <div>
+            <span class="block text-xs font-bold text-slate-700 mb-2">Business Category</span>
+            <div class="flex flex-wrap gap-2" id="qNichePills">
+              <!-- Populated by JS -->
+            </div>
+          </div>
+
+          <!-- Synced Package Summary -->
+          <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4 text-xs space-y-1.5">
+            <div class="flex justify-between">
+              <span class="text-slate-500">Selected Plan:</span>
+              <span id="qPlanSummary" class="font-bold text-pulse-900">Growth Pro (₹15,000)</span>
+            </div>
+            <div class="flex justify-between">
+              <span class="text-slate-500">Add-Ons:</span>
+              <span id="qAddonsSummary" class="font-semibold text-indigo-700">None selected</span>
+            </div>
+            <div class="flex justify-between pt-1.5 border-t border-slate-200">
+              <span class="font-bold text-slate-700">Estimated Package Total:</span>
+              <span id="qTotalSummary" class="font-display font-extrabold text-sm text-emerald-700">₹15,000</span>
+            </div>
+          </div>
+
+          <!-- Toggle Pills: Message Harsh or Dev -->
+          <div>
+            <span class="block text-xs font-bold text-slate-700 mb-2">Choose Co-Founder to Message</span>
+            <div class="grid grid-cols-2 gap-2.5">
+              <button
+                type="button"
+                id="selectFounderHarsh"
+                onclick="selectTargetFounder(0)"
+                class="py-3 px-4 rounded-xl border-2 border-indigo-600 bg-indigo-50 text-pulse-900 font-bold text-xs sm:text-sm transition cursor-pointer flex items-center justify-center gap-2"
+              >
+                <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+                <span>Message Harsh</span>
+              </button>
+              <button
+                type="button"
+                id="selectFounderDev"
+                onclick="selectTargetFounder(1)"
+                class="py-3 px-4 rounded-xl border border-slate-200 bg-slate-50 text-slate-600 hover:border-slate-300 font-semibold text-xs sm:text-sm transition cursor-pointer flex items-center justify-center gap-2"
+              >
+                <span class="w-2 h-2 rounded-full bg-slate-400"></span>
+                <span>Message Dev</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Send Custom Quote on WhatsApp Button -->
+          <div class="space-y-2.5 pt-1">
+            <a
+              id="primaryWaQuoteBtn"
+              href="#"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="w-full inline-flex items-center justify-center gap-2.5 bg-wa-500 hover:bg-wa-600 text-pulse-950 font-extrabold text-sm sm:text-base py-4 px-6 rounded-2xl shadow-lg shadow-emerald-500/25 transition active:scale-[0.99]"
+            >
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.391c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.078c-.25.703-1.438 1.344-2 1.422-.516.078-1.172.109-1.906-.125-.453-.141-1.031-.328-1.766-.656-3.094-1.344-5.109-4.484-5.266-4.688-.156-.203-1.266-1.688-1.266-3.219 0-1.531.797-2.281 1.078-2.594.281-.313.625-.391.828-.391.203 0 .406 0 .594.016.188.016.438-.078.688.531.25.609.859 2.094.938 2.25.078.156.125.344.031.547-.094.203-.156.344-.313.516-.156.172-.328.391-.469.516-.156.156-.328.328-.141.641.188.313.844 1.391 1.813 2.25 1.25 1.109 2.297 1.453 2.609 1.609.313.156.5.141.688-.078.188-.219.797-.922 1.016-1.234.219-.313.438-.266.734-.156.297.109 1.875.891 2.203 1.047.328.156.547.234.625.375.078.141.078.813-.172 1.516z"/>
+              </svg>
+              <span id="primaryWaBtnText">Send Custom Quote to Harsh on WhatsApp</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right 5 Cols: Two Sleek Founder Cards (Harsh & Dev) -->
+        <div class="lg:col-span-5 space-y-5" id="founderCardsContainer">
+          <!-- Populated from AGENCY_CONFIG.founders -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       7. EXPANDABLE FAQ ACCORDION
+       ===================================================================== -->
+  <section id="faq" class="max-w-4xl mx-auto px-4 py-16">
+    <div class="text-center mb-10">
+      <span class="inline-block text-xs font-bold uppercase tracking-wider text-indigo-700 bg-indigo-100 px-3 py-1 rounded-full">
+        FAQ
+      </span>
+      <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-pulse-900 mt-3">
+        Quick Answers Before We Launch
+      </h2>
+    </div>
+
+    <div class="space-y-3" id="faqContainer">
+      <!-- Populated by JS -->
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       FOOTER
+       ===================================================================== -->
+  <footer class="bg-pulse-950 text-slate-400 py-10 border-t border-slate-800">
+    <div class="max-w-6xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm">
+      <div class="text-center sm:text-left">
+        <span class="font-display font-extrabold text-white">Pixel<span class="text-emerald-400">Pulse</span></span>
+        <span class="mx-2 text-slate-600">•</span>
+        <span class="agency-city text-slate-300">Ahmedabad • Serving Brands Across India</span>
+        <p class="text-xs text-slate-500 mt-1">
+          © <span id="footerYear">2026</span> PixelPulse Digital Studio. Built by Harsh & Dev.
+        </p>
+      </div>
+      <div class="flex items-center gap-4 text-xs">
+        <a href="#demo" class="hover:text-emerald-400 transition">Live Demo</a>
+        <a href="#roi" class="hover:text-emerald-400 transition">ROI Calculator</a>
+        <a href="#pricing" class="hover:text-emerald-400 transition">Pricing</a>
+        <a href="#contact" class="hover:text-emerald-400 transition">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =====================================================================
+       8. FLOATING BOTTOM-RIGHT DUAL-WHATSAPP CHAT WIDGET
+       ===================================================================== -->
+  <div class="fixed bottom-5 right-5 z-50 flex flex-col items-end">
+    <!-- Popup Card -->
+    <div
+      id="floatingWaPopup"
+      class="hidden mb-3 w-72 bg-white border border-slate-200 rounded-3xl shadow-2xl overflow-hidden transition-all"
+    >
+      <div class="bg-pulse-900 text-white px-4 py-3.5 flex items-center justify-between">
+        <div>
+          <h4 class="font-display font-bold text-sm">Chat with Pixel<span class="text-emerald-400">Pulse</span></h4>
+          <p class="text-[11px] text-indigo-300">Tap a co-founder to start on WhatsApp</p>
+        </div>
+        <button
+          type="button"
+          onclick="toggleFloatingWa(false)"
+          class="text-slate-400 hover:text-white p-1 cursor-pointer"
+          aria-label="Close chat menu"
+        >
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 6L6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div id="floatingWaList" class="p-3 space-y-2 bg-slate-50">
+        <!-- Populated from AGENCY_CONFIG.founders -->
+      </div>
+    </div>
+
+    <!-- Floating Trigger Button -->
+    <button
+      type="button"
+      onclick="toggleFloatingWa()"
+      class="relative w-14 h-14 rounded-full bg-wa-500 hover:bg-wa-600 text-pulse-950 shadow-xl shadow-emerald-500/35 flex items-center justify-center transition transform hover:scale-105 active:scale-95 cursor-pointer"
+      aria-label="Chat on WhatsApp"
+    >
+      <span class="absolute -top-0.5 -right-0.5 flex h-3.5 w-3.5">
+        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-indigo-400 opacity-75"></span>
+        <span class="relative inline-flex rounded-full h-3.5 w-3.5 bg-indigo-500 border-2 border-white"></span>
+      </span>
+      <svg class="w-7 h-7" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.391c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.078c-.25.703-1.438 1.344-2 1.422-.516.078-1.172.109-1.906-.125-.453-.141-1.031-.328-1.766-.656-3.094-1.344-5.109-4.484-5.266-4.688-.156-.203-1.266-1.688-1.266-3.219 0-1.531.797-2.281 1.078-2.594.281-.313.625-.391.828-.391.203 0 .406 0 .594.016.188.016.438-.078.688.531.25.609.859 2.094.938 2.25.078.156.125.344.031.547-.094.203-.156.344-.313.516-.156.172-.328.391-.469.516-.156.156-.328.328-.141.641.188.313.844 1.391 1.813 2.25 1.25 1.109 2.297 1.453 2.609 1.609.313.156.5.141.688-.078.188-.219.797-.922 1.016-1.234.219-.313.438-.266.734-.156.297.109 1.875.891 2.203 1.047.328.156.547.234.625.375.078.141.078.813-.172 1.516z"/>
+      </svg>
+    </button>
+  </div>
+
+  <!-- Toast Notification -->
+  <div
+    id="toastBox"
+    class="hidden fixed bottom-6 left-1/2 -translate-x-1/2 z-50 bg-pulse-900 text-white text-xs font-bold px-5 py-3 rounded-full shadow-2xl border border-emerald-400/50 flex items-center gap-2"
+  >
+    <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+    <span id="toastMessage">Copied!</span>
+  </div>
+
+  <!-- =====================================================================
+       JAVASCRIPT LOGIC & AGENCY CONFIGURATION
+       ===================================================================== -->
+  <script>
+    /* =====================================================================
+       AGENCY_CONFIG — Edit your agency name, location, or founder numbers here
+       ===================================================================== */
+    const AGENCY_CONFIG = {
+      agencyName: "PixelPulse",
+      tagline: "High-Converting Websites & Viral Reels for Growing Brands",
+      locationBadge: "Ahmedabad • Serving Brands Across India",
+      founders: [
+        {
+          name: "Harsh",
+          role: "Co-Founder • Web & Strategy",
+          phoneDisplay: "+91 97732 01544",
+          whatsapp: "919773201544",
+          tel: "+919773201544",
+          initials: "H"
+        },
+        {
+          name: "Dev",
+          role: "Co-Founder • Design & Client Growth",
+          phoneDisplay: "+91 70965 88238",
+          whatsapp: "917096588238",
+          tel: "+917096588238",
+          initials: "D"
+        }
+      ]
+    };
+
+    // =====================================================================
+    // LIVE PHONE SIMULATOR DATA & STATE
+    // =====================================================================
+    const SIM_DEFAULTS = {
+      turf: "Ace Turf Arena",
+      gym: "Iron Pulse Gym",
+      cafe: "Bean & Brew Cafe"
+    };
+
+    const SIM_BENEFITS = {
+      turf: {
+        title: "Sports Turf Booking Experience",
+        points: [
+          "Day (₹1,300/hr) & Prime Night (₹1,600/hr) interactive slot selector",
+          "Calculates multi-hour totals instantly & formats a ready WhatsApp booking",
+          "Zero 15–20% commission fees paid to third-party aggregator apps"
+        ]
+      },
+      gym: {
+        title: "Fitness Gym Membership & Trial Funnel",
+        points: [
+          "Selectable Free Trial, Monthly (₹1,500), and Quarterly (₹3,999) plans",
+          "Optional Personal Training (PT) add-on toggle with instant quote update",
+          "Turns Instagram Reel viewers into walk-in gym trials via 1-tap WhatsApp"
+        ]
+      },
+      cafe: {
+        title: "Cafe & Food Direct Ordering Mini-App",
+        points: [
+          "Interactive menu with crisp + / - quantity controls and live cart total",
+          "Instant WhatsApp table or takeaway order message in one tap",
+          "Faster and cleaner than static PDF menus on mobile phones"
+        ]
+      }
+    };
+
+    const TURF_SLOTS = [
+      { id: "t1", label: "6 AM - 7 AM", tier: "Day", price: 1300 },
+      { id: "t2", label: "4 PM - 5 PM", tier: "Day", price: 1300 },
+      { id: "t3", label: "7 PM - 8 PM", tier: "Night", price: 1600 },
+      { id: "t4", label: "8 PM - 9 PM", tier: "Night", price: 1600 },
+      { id: "t5", label: "9 PM - 10 PM", tier: "Night", price: 1600 },
+      { id: "t6", label: "10 PM - 11 PM", tier: "Night", price: 1600 }
+    ];
+
+    const GYM_PLANS = [
+      { id: "g0", name: "1-Day Free Trial", price: 0, desc: "Experience the gym free" },
+      { id: "g1", name: "Monthly Plan", price: 1500, desc: "Full gym + cardio access" },
+      { id: "g2", name: "Quarterly Plan", price: 3999, desc: "Save ₹500 • Most Popular" }
+    ];
+
+    const CAFE_ITEMS = [
+      { id: "c1", name: "Peri-Peri Fries", price: 140 },
+      { id: "c2", name: "Hazelnut Cold Coffee", price: 170 },
+      { id: "c3", name: "Club Cheese Sandwich", price: 190 }
+    ];
+
+    let simState = {
+      activeTab: "turf",
+      userEditedName: false,
+      bizName: "Ace Turf Arena",
+      selectedTurfSlots: ["t3"],
+      showTurfPopup: false,
+      selectedGymPlan: "g2",
+      gymIncludePt: false,
+      showGymPopup: false,
+      cafeCart: { c1: 1, c2: 1, c3: 0 },
+      showCafePopup: false
+    };
+
+    // =====================================================================
+    // PRICING & QUOTE BUILDER DATA & STATE
+    // =====================================================================
+    const PRICING_PLANS = {
+      buyout: [
+        {
+          id: "buy-starter",
+          name: "Starter Launch",
+          price: 8000,
+          priceLabel: "₹8,000",
+          sub: "One-Time Buyout • Full Ownership",
+          popular: false,
+          features: [
+            "1-Page High-Converting Mobile Website",
+            "Direct WhatsApp Booking / Lead Flow",
+            "Google Maps Pin & Click-to-Call Setup",
+            "Live Launch in 48 Hours + ₹0 Hosting Fees"
+          ]
+        },
+        {
+          id: "buy-pro",
+          name: "Growth Pro",
+          price: 15000,
+          priceLabel: "₹15,000",
+          sub: "One-Time Buyout • Most Popular",
+          popular: true,
+          features: [
+            "Multi-Section Brand Website + Interactive Picker",
+            "15-Second Viral Instagram Promo Reel Included",
+            "Custom .in / .com Domain Setup Assistance",
+            "Full Source Code & GitHub Ownership Handover"
+          ]
+        }
+      ],
+      rent: [
+        {
+          id: "rent-starter",
+          name: "Starter Launch",
+          price: 1500,
+          setupFee: 2500,
+          priceLabel: "₹1,500/mo",
+          sub: "+ ₹2,500 One-Time Setup",
+          popular: false,
+          features: [
+            "Full Mobile Booking Site Hosted & Managed",
+            "Same-Day WhatsApp Price & Offer Updates",
+            "Free SSL Security & High-Speed Hosting",
+            "Start Fast with Low Upfront Cost"
+          ]
+        },
+        {
+          id: "rent-pro",
+          name: "Growth Pro",
+          price: 2500,
+          setupFee: 2500,
+          priceLabel: "₹2,500/mo",
+          sub: "+ ₹2,500 One-Time Setup",
+          popular: true,
+          features: [
+            "Everything in Starter Launch Monthly",
+            "2 Fresh 15-Sec Promo Reels Every Month",
+            "Festival Banners & Google Profile Updates",
+            "Priority Direct Support from Harsh & Dev"
+          ]
+        }
+      ]
+    };
+
+    const ADDONS = [
+      { id: "addon-reel", name: "15-Sec Promo Reel", price: 2000 },
+      { id: "addon-domain", name: "Custom .in Domain Setup", price: 800 },
+      { id: "addon-seo", name: "Google Maps & Local SEO", price: 1500 },
+      { id: "addon-page", name: "Extra Gallery / Menu Page", price: 1500 }
+    ];
+
+    const QUOTE_NICHES = [
+      "Sports Turf",
+      "Fitness Gym",
+      "Cafe & Food",
+      "Salon / Studio",
+      "Coaching / Academy",
+      "Other Brand"
+    ];
+
+    let pricingState = {
+      mode: "buyout",
+      selectedPlanId: "buy-pro",
+      selectedAddons: [],
+      selectedNiche: "Sports Turf",
+      targetFounderIndex: 0 // 0 = Harsh, 1 = Dev
+    };
+
+    const FAQ_DATA = [
+      {
+        q: "Who owns the .in or .com domain name?",
+        a: "You have 100% ownership. We register your .in or .com domain under your own email address so your brand name always belongs to you."
+      },
+      {
+        q: "What is the difference between Buyout and Monthly Rent?",
+        a: "With Full Ownership (Buyout), you pay once (₹8,000 or ₹15,000) and own the website with ₹0 monthly hosting fees. With At Rent (Monthly Subscription), you pay a small ₹2,500 setup + ₹1,500/mo or ₹2,500/mo and we handle all hosting, updates, and optional monthly Reels."
+      },
+      {
+        q: "How fast is the delivery time?",
+        a: "Once you approve the design and send your photos and prices on WhatsApp, we launch your live website within 48 hours."
+      },
+      {
+        q: "How do WhatsApp updates work later?",
+        a: "Need to change slot prices, add a weekend tournament banner, or update menu items? Just message Harsh or Dev on WhatsApp and we update your live site the same day."
+      }
+    ];
+
+    // =====================================================================
+    // 1. HERO ANIMATED COUNTERS
+    // =====================================================================
+    function animateCounters() {
+      document.querySelectorAll(".stat-counter").forEach(el => {
+        const target = parseInt(el.dataset.target, 10);
+        if (target === 0) {
+          el.textContent = "0";
+          return;
+        }
+        let current = 0;
+        const step = Math.max(1, Math.ceil(target / 28));
+        const timer = setInterval(() => {
+          current += step;
+          if (current >= target) {
+            el.textContent = target;
+            clearInterval(timer);
+          } else {
+            el.textContent = current;
+          }
+        }, 28);
+      });
+    }
+
+    // =====================================================================
+    // 2. LIVE PHONE SIMULATOR LOGIC
+    // =====================================================================
+    function handleSimNameInput() {
+      const val = document.getElementById("simBizName").value;
+      simState.userEditedName = val.trim().length > 0;
+      simState.bizName = val.trim() || SIM_DEFAULTS[simState.activeTab];
+      renderPhoneScreen();
+    }
+
+    function switchSimTab(tabKey, btnEl) {
+      simState.activeTab = tabKey;
+      simState.showTurfPopup = false;
+      simState.showGymPopup = false;
+      simState.showCafePopup = false;
+
+      if (!simState.userEditedName) {
+        simState.bizName = SIM_DEFAULTS[tabKey];
+        document.getElementById("simBizName").value = SIM_DEFAULTS[tabKey];
+      }
+
+      document.querySelectorAll(".sim-tab-btn").forEach(b => {
+        b.className = "sim-tab-btn px-4 py-3 rounded-2xl text-xs sm:text-sm font-semibold bg-slate-100 hover:bg-slate-200 text-slate-700 transition cursor-pointer flex items-center justify-center gap-2";
+      });
+      btnEl.className = "sim-tab-btn px-4 py-3 rounded-2xl text-xs sm:text-sm font-bold bg-indigo-600 text-white shadow-md shadow-indigo-500/25 transition cursor-pointer flex items-center justify-center gap-2";
+
+      renderSimBenefits();
+      renderPhoneScreen();
+    }
+
+    function renderSimBenefits() {
+      const info = SIM_BENEFITS[simState.activeTab];
+      document.getElementById("simBenefitCard").innerHTML = `
+        <h3 class="font-display font-bold text-sm sm:text-base text-pulse-900">${info.title}</h3>
+        <ul class="space-y-2">
+          ${info.points.map(p => `
+            <li class="flex items-start gap-2 text-xs sm:text-sm text-slate-600">
+              <span class="text-emerald-500 font-bold mt-0.5">✓</span>
+              <span>${p}</span>
+            </li>
+          `).join("")}
+        </ul>
+      `;
+    }
+
+    function renderPhoneScreen() {
+      const screen = document.getElementById("phoneScreen");
+      const biz = escapeHtml(simState.bizName);
+
+      if (simState.activeTab === "turf") {
+        let total = 0;
+        const chosenLabels = [];
+        TURF_SLOTS.forEach(s => {
+          if (simState.selectedTurfSlots.includes(s.id)) {
+            total += s.price;
+            chosenLabels.push(s.label);
+          }
+        });
+
+        screen.innerHTML = `
+          <div class="space-y-3.5">
+            <div class="flex items-center justify-between border-b border-slate-800 pb-3">
+              <div>
+                <span class="text-[10px] font-bold uppercase tracking-wider text-emerald-400">● Live Turf Slots</span>
+                <h4 class="font-display font-bold text-base text-white truncate max-w-[180px]">${biz}</h4>
+              </div>
+              <span class="text-[10px] bg-indigo-500/20 text-indigo-300 px-2 py-1 rounded-lg font-semibold">₹1.3k / ₹1.6k</span>
+            </div>
+
+            <div>
+              <p class="text-[11px] text-slate-400 mb-2">Tap time slots to calculate ₹ total:</p>
+              <div class="grid grid-cols-2 gap-2">
+                ${TURF_SLOTS.map(s => {
+                  const sel = simState.selectedTurfSlots.includes(s.id);
+                  return `
+                    <button type="button" onclick="toggleSimTurfSlot('${s.id}')"
+                      class="p-2 rounded-xl border text-left transition cursor-pointer ${
+                        sel
+                          ? "bg-emerald-400 border-emerald-300 text-pulse-950 font-bold shadow"
+                          : "bg-pulse-950 border-slate-700 hover:border-indigo-400 text-slate-200"
+                      }">
+                      <div class="text-[11px] leading-tight">${s.label}</div>
+                      <div class="text-[10px] mt-0.5 ${sel ? "text-pulse-900 font-extrabold" : "text-emerald-400"}">
+                        ₹${s.price} • ${s.tier}
+                      </div>
+                    </button>
+                  `;
+                }).join("")}
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-4 pt-3 border-t border-slate-800 space-y-2.5">
+            <div class="flex items-center justify-between bg-pulse-950 rounded-xl p-3 border border-slate-800">
+              <div>
+                <span class="text-[10px] text-slate-400 block">${chosenLabels.length} hr(s) selected</span>
+                <span class="font-display font-extrabold text-xl text-white">₹${total.toLocaleString("en-IN")}</span>
+              </div>
+              <button type="button" onclick="toggleSimTurfPopup()"
+                class="bg-wa-500 hover:bg-wa-600 text-pulse-950 font-extrabold text-[11px] px-3 py-2 rounded-xl cursor-pointer transition">
+                Book on WhatsApp
+              </button>
+            </div>
+
+            ${simState.showTurfPopup ? `
+              <div class="bg-emerald-950/90 border border-emerald-400/50 rounded-xl p-3 text-[11px] text-emerald-100 space-y-1">
+                <div class="flex justify-between items-center text-emerald-400 font-bold text-[10px] uppercase">
+                  <span>WhatsApp Booking Preview</span>
+                  <button type="button" onclick="toggleSimTurfPopup()" class="text-slate-300 hover:text-white cursor-pointer">✕</button>
+                </div>
+                <p class="whitespace-pre-line leading-snug">Hi ${biz}! 🏏\nSlots: ${chosenLabels.join(", ")}\nTotal: ₹${total.toLocaleString("en-IN")}\nPlease confirm!</p>
+              </div>
+            ` : ""}
+          </div>
+        `;
+      } else if (simState.activeTab === "gym") {
+        const plan = GYM_PLANS.find(p => p.id === simState.selectedGymPlan) || GYM_PLANS[2];
+        const ptCost = simState.gymIncludePt ? 2500 : 0;
+        const gymTotal = plan.price + ptCost;
+
+        screen.innerHTML = `
+          <div class="space-y-3">
+            <div class="flex items-center justify-between border-b border-slate-800 pb-3">
+              <div>
+                <span class="text-[10px] font-bold uppercase tracking-wider text-indigo-400">● Open 5 AM – 10 PM</span>
+                <h4 class="font-display font-bold text-base text-white truncate max-w-[190px]">${biz}</h4>
+              </div>
+              <span class="text-[10px] bg-emerald-500/20 text-emerald-300 px-2 py-1 rounded-lg font-semibold">Fitness</span>
+            </div>
+
+            <div class="space-y-2">
+              <p class="text-[11px] text-slate-400">Select membership or trial:</p>
+              ${GYM_PLANS.map(p => {
+                const sel = simState.selectedGymPlan === p.id;
+                return `
+                  <button type="button" onclick="selectSimGymPlan('${p.id}')"
+                    class="w-full p-2.5 rounded-xl border flex items-center justify-between text-left transition cursor-pointer ${
+                      sel
+                        ? "bg-indigo-600/25 border-indigo-400 text-white"
+                        : "bg-pulse-950 border-slate-800 hover:border-slate-600 text-slate-300"
+                    }">
+                    <div>
+                      <div class="font-bold text-xs">${p.name}</div>
+                      <div class="text-[10px] text-slate-400">${p.desc}</div>
+                    </div>
+                    <div class="font-display font-extrabold text-sm text-emerald-400">
+                      ${p.price === 0 ? "FREE" : "₹" + p.price.toLocaleString("en-IN")}
+                    </div>
+                  </button>
+                `;
+              }).join("")}
+
+              <!-- Personal Training Add-on Toggle -->
+              <button type="button" onclick="toggleSimGymPt()"
+                class="w-full p-2.5 rounded-xl border flex items-center justify-between text-left transition cursor-pointer ${
+                  simState.gymIncludePt
+                    ? "bg-emerald-500/15 border-emerald-400 text-emerald-200"
+                    : "bg-pulse-950 border-dashed border-slate-700 text-slate-400 hover:border-slate-500"
+                }">
+                <span class="text-[11px] font-semibold">+ Personal Training (PT) Add-On</span>
+                <span class="text-[11px] font-bold">${simState.gymIncludePt ? "✓ Added (+₹2,500)" : "+₹2,500"}</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="mt-4 pt-3 border-t border-slate-800 space-y-2.5">
+            <div class="flex items-center justify-between bg-pulse-950 rounded-xl p-3 border border-slate-800">
+              <div>
+                <span class="text-[10px] text-slate-400 block">${plan.name}</span>
+                <span class="font-display font-extrabold text-xl text-white">₹${gymTotal.toLocaleString("en-IN")}</span>
+              </div>
+              <button type="button" onclick="toggleSimGymPopup()"
+                class="bg-wa-500 hover:bg-wa-600 text-pulse-950 font-extrabold text-[11px] px-3 py-2 rounded-xl cursor-pointer transition">
+                Book on WhatsApp
+              </button>
+            </div>
+
+            ${simState.showGymPopup ? `
+              <div class="bg-indigo-950/90 border border-indigo-400/50 rounded-xl p-3 text-[11px] text-indigo-100 space-y-1">
+                <div class="flex justify-between items-center text-emerald-400 font-bold text-[10px] uppercase">
+                  <span>Gym Booking Preview</span>
+                  <button type="button" onclick="toggleSimGymPopup()" class="text-slate-300 hover:text-white cursor-pointer">✕</button>
+                </div>
+                <p class="whitespace-pre-line leading-snug">Hi ${biz}! 🏋️\nPlan: ${plan.name}${simState.gymIncludePt ? " + Personal Training" : ""}\nTotal: ₹${gymTotal.toLocaleString("en-IN")}</p>
+              </div>
+            ` : ""}
+          </div>
+        `;
+      } else {
+        // Cafe & Food
+        let cartTotal = 0;
+        const orderLines = [];
+        CAFE_ITEMS.forEach(item => {
+          const qty = simState.cafeCart[item.id] || 0;
+          if (qty > 0) {
+            cartTotal += qty * item.price;
+            orderLines.push(`${qty}x ${item.name}`);
+          }
+        });
+
+        screen.innerHTML = `
+          <div class="space-y-3.5">
+            <div class="flex items-center justify-between border-b border-slate-800 pb-3">
+              <div>
+                <span class="text-[10px] font-bold uppercase tracking-wider text-emerald-400">● Fresh & Quick Order</span>
+                <h4 class="font-display font-bold text-base text-white truncate max-w-[190px]">${biz}</h4>
+              </div>
+              <span class="text-[10px] bg-indigo-500/20 text-indigo-300 px-2 py-1 rounded-lg font-semibold">Menu</span>
+            </div>
+
+            <div class="space-y-2">
+              <p class="text-[11px] text-slate-400">Tap + / - to test instant WhatsApp order:</p>
+              ${CAFE_ITEMS.map(item => {
+                const qty = simState.cafeCart[item.id] || 0;
+                return `
+                  <div class="bg-pulse-950 border border-slate-800 rounded-xl p-2.5 flex items-center justify-between">
+                    <div>
+                      <div class="text-xs font-bold text-white">${item.name}</div>
+                      <div class="text-[11px] text-emerald-400 font-semibold">₹${item.price}</div>
+                    </div>
+                    <div class="flex items-center gap-2 bg-slate-900 rounded-lg p-1 border border-slate-700">
+                      <button type="button" onclick="updateCafeQty('${item.id}', -1)" class="w-6 h-6 rounded bg-slate-800 hover:bg-slate-700 text-white font-bold text-xs cursor-pointer">-</button>
+                      <span class="text-xs font-bold w-4 text-center">${qty}</span>
+                      <button type="button" onclick="updateCafeQty('${item.id}', 1)" class="w-6 h-6 rounded bg-emerald-400 text-pulse-950 font-bold text-xs cursor-pointer">+</button>
+                    </div>
+                  </div>
+                `;
+              }).join("")}
+            </div>
+          </div>
+
+          <div class="mt-4 pt-3 border-t border-slate-800 space-y-2.5">
+            <div class="flex items-center justify-between bg-pulse-950 rounded-xl p-3 border border-slate-800">
+              <div>
+                <span class="text-[10px] text-slate-400 block">Cart Total</span>
+                <span class="font-display font-extrabold text-xl text-white">₹${cartTotal.toLocaleString("en-IN")}</span>
+              </div>
+              <button type="button" onclick="toggleSimCafePopup()"
+                class="bg-wa-500 hover:bg-wa-600 text-pulse-950 font-extrabold text-[11px] px-3 py-2 rounded-xl cursor-pointer transition">
+                WhatsApp Order
+              </button>
+            </div>
+
+            ${simState.showCafePopup ? `
+              <div class="bg-emerald-950/90 border border-emerald-400/50 rounded-xl p-3 text-[11px] text-emerald-100 space-y-1">
+                <div class="flex justify-between items-center text-emerald-400 font-bold text-[10px] uppercase">
+                  <span>Order Preview</span>
+                  <button type="button" onclick="toggleSimCafePopup()" class="text-slate-300 hover:text-white cursor-pointer">✕</button>
+                </div>
+                <p class="whitespace-pre-line leading-snug">Hi ${biz}! ☕\nOrder: ${orderLines.length ? orderLines.join(", ") : "Add items above"}\nTotal: ₹${cartTotal.toLocaleString("en-IN")}</p>
+              </div>
+            ` : ""}
+          </div>
+        `;
+      }
+    }
+
+    function toggleSimTurfSlot(id) {
+      const idx = simState.selectedTurfSlots.indexOf(id);
+      if (idx > -1) {
+        if (simState.selectedTurfSlots.length > 1) simState.selectedTurfSlots.splice(idx, 1);
+      } else {
+        simState.selectedTurfSlots.push(id);
+      }
+      renderPhoneScreen();
+    }
+    function toggleSimTurfPopup() {
+      simState.showTurfPopup = !simState.showTurfPopup;
+      renderPhoneScreen();
+    }
+    function selectSimGymPlan(id) {
+      simState.selectedGymPlan = id;
+      renderPhoneScreen();
+    }
+    function toggleSimGymPt() {
+      simState.gymIncludePt = !simState.gymIncludePt;
+      renderPhoneScreen();
+    }
+    function toggleSimGymPopup() {
+      simState.showGymPopup = !simState.showGymPopup;
+      renderPhoneScreen();
+    }
+    function updateCafeQty(id, delta) {
+      simState.cafeCart[id] = Math.max(0, (simState.cafeCart[id] || 0) + delta);
+      renderPhoneScreen();
+    }
+    function toggleSimCafePopup() {
+      simState.showCafePopup = !simState.showCafePopup;
+      renderPhoneScreen();
+    }
+    function transferSimToQuote() {
+      document.getElementById("qBizName").value = simState.bizName;
+      const map = { turf: "Sports Turf", gym: "Fitness Gym", cafe: "Cafe & Food" };
+      pricingState.selectedNiche = map[simState.activeTab] || "Sports Turf";
+      renderQuoteNichePills();
+      updateQuoteUI();
+      document.getElementById("contact").scrollIntoView({ behavior: "smooth" });
+    }
+
+    // =====================================================================
+    // 3. ROI & PAYBACK CALCULATOR LOGIC
+    // =====================================================================
+    function updateRoiCalculator() {
+      const spend = parseInt(document.getElementById("roiSpendSlider").value, 10);
+      const weekly = parseInt(document.getElementById("roiWeeklySlider").value, 10);
+
+      const monthly = weekly * 4 * spend;
+      const yearly = monthly * 12;
+      const dailyRev = monthly / 30;
+      const paybackDays = Math.max(1, Math.ceil(8000 / dailyRev));
+
+      document.getElementById("roiSpendVal").textContent = spend.toLocaleString("en-IN");
+      document.getElementById("roiWeeklyVal").textContent = weekly;
+      document.getElementById("roiMonthlyOut").textContent = monthly.toLocaleString("en-IN");
+      document.getElementById("roiYearlyOut").textContent = yearly.toLocaleString("en-IN");
+      document.getElementById("roiPaybackDays").textContent = paybackDays;
+    }
+
+    // =====================================================================
+    // 4. PRICING & CUSTOM PACKAGE BUILDER LOGIC
+    // =====================================================================
+    function setPricingMode(mode) {
+      pricingState.mode = mode;
+      const plans = PRICING_PLANS[mode];
+      const popular = plans.find(p => p.popular) || plans[0];
+      pricingState.selectedPlanId = popular.id;
+
+      const btnBuy = document.getElementById("btnModeBuyout");
+      const btnRent = document.getElementById("btnModeRent");
+      if (mode === "buyout") {
+        btnBuy.className = "px-4 sm:px-6 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-indigo-600 text-white shadow transition cursor-pointer";
+        btnRent.className = "px-4 sm:px-6 py-2.5 rounded-xl text-xs sm:text-sm font-semibold text-slate-700 hover:text-pulse-900 transition cursor-pointer";
+      } else {
+        btnRent.className = "px-4 sm:px-6 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-indigo-600 text-white shadow transition cursor-pointer";
+        btnBuy.className = "px-4 sm:px-6 py-2.5 rounded-xl text-xs sm:text-sm font-semibold text-slate-700 hover:text-pulse-900 transition cursor-pointer";
+      }
+
+      renderPricingCards();
+      updateEstimateAndQuote();
+    }
+
+    function renderPricingCards() {
+      const plans = PRICING_PLANS[pricingState.mode];
+      document.getElementById("pricingCardsGrid").innerHTML = plans.map(p => {
+        const isSelected = pricingState.selectedPlanId === p.id;
+        return `
+          <div class="relative rounded-3xl p-6 sm:p-8 flex flex-col justify-between transition ${
+            p.popular
+              ? "bg-pulse-900 text-white border-2 border-indigo-500 shadow-xl"
+              : "bg-white text-pulse-900 border border-slate-200 shadow-sm"
+          } ${isSelected ? "ring-4 ring-emerald-400/30" : ""}">
+            ${p.popular ? `
+              <span class="absolute -top-3.5 right-6 bg-gradient-to-r from-indigo-500 to-emerald-400 text-pulse-950 font-extrabold text-[11px] uppercase tracking-wider px-3.5 py-1 rounded-full shadow">
+                Most Popular
+              </span>
+            ` : ""}
+            <div>
+              <h3 class="font-display font-bold text-xl">${p.name}</h3>
+              <div class="mt-3 font-display font-extrabold text-3xl sm:text-4xl">${p.priceLabel}</div>
+              <p class="text-xs font-semibold mt-1 ${p.popular ? "text-emerald-400" : "text-indigo-600"}">${p.sub}</p>
+
+              <ul class="mt-6 space-y-2.5 text-xs sm:text-sm pt-5 border-t ${p.popular ? "border-slate-800 text-slate-200" : "border-slate-100 text-slate-600"}">
+                ${p.features.map(f => `
+                  <li class="flex items-start gap-2">
+                    <span class="text-emerald-400 font-bold">✓</span>
+                    <span>${f}</span>
+                  </li>
+                `).join("")}
+              </ul>
+            </div>
+
+            <button type="button" onclick="selectPricingPlan('${p.id}')"
+              class="mt-7 w-full py-3.5 px-4 rounded-xl font-bold text-xs sm:text-sm transition cursor-pointer ${
+                isSelected
+                  ? "bg-emerald-400 text-pulse-950 shadow-md"
+                  : p.popular
+                    ? "bg-indigo-500/20 hover:bg-emerald-400 text-indigo-200 hover:text-pulse-950 border border-indigo-400/50"
+                    : "bg-slate-100 hover:bg-pulse-900 text-pulse-900 hover:text-white"
+              }">
+              ${isSelected ? "✓ Selected Plan" : `Choose ${p.name}`}
+            </button>
+          </div>
+        `;
+      }).join("");
+    }
+
+    function selectPricingPlan(planId) {
+      pricingState.selectedPlanId = planId;
+      renderPricingCards();
+      updateEstimateAndQuote();
+    }
+
+    function renderAddons() {
+      document.getElementById("addonsContainer").innerHTML = ADDONS.map(a => {
+        const active = pricingState.selectedAddons.includes(a.id);
+        return `
+          <button type="button" onclick="toggleAddon('${a.id}')"
+            class="p-3.5 rounded-2xl border text-left flex items-center justify-between gap-2 transition cursor-pointer ${
+              active
+                ? "bg-indigo-50 border-indigo-500 text-pulse-900 shadow-sm"
+                : "bg-slate-50 border-slate-200 hover:border-slate-300 text-slate-700"
+            }">
+            <div>
+              <div class="text-xs font-bold">${a.name}</div>
+              <div class="text-[11px] font-semibold text-emerald-600">+ ₹${a.price.toLocaleString("en-IN")}</div>
+            </div>
+            <span class="w-6 h-6 rounded-full flex items-center justify-center text-xs font-bold shrink-0 ${
+              active ? "bg-indigo-600 text-white" : "bg-slate-200 text-slate-500"
+            }">
+              ${active ? "✓" : "+"}
+            </span>
+          </button>
+        `;
+      }).join("");
+    }
+
+    function toggleAddon(addonId) {
+      const idx = pricingState.selectedAddons.indexOf(addonId);
+      if (idx > -1) pricingState.selectedAddons.splice(idx, 1);
+      else pricingState.selectedAddons.push(addonId);
+      renderAddons();
+      updateEstimateAndQuote();
+    }
+
+    function updateEstimateAndQuote() {
+      const plan = PRICING_PLANS[pricingState.mode].find(p => p.id === pricingState.selectedPlanId) || PRICING_PLANS[pricingState.mode][0];
+      const addonTotal = pricingState.selectedAddons.reduce((sum, id) => {
+        const found = ADDONS.find(a => a.id === id);
+        return sum + (found ? found.price : 0);
+      }, 0);
+
+      let displayTotal = "";
+      if (pricingState.mode === "buyout") {
+        displayTotal = `₹${(plan.price + addonTotal).toLocaleString("en-IN")}`;
+      } else {
+        const upfront = (plan.setupFee || 2500) + addonTotal;
+        displayTotal = `₹${upfront.toLocaleString("en-IN")} setup + ₹${plan.price.toLocaleString("en-IN")}/mo`;
+      }
+
+      document.getElementById("liveEstimateBadge").textContent = displayTotal;
+      updateQuoteUI();
+    }
+
+    // =====================================================================
+    // 5. DIRECT FOUNDER CARDS & QUOTE BUILDER
+    // =====================================================================
+    function renderQuoteNichePills() {
+      document.getElementById("qNichePills").innerHTML = QUOTE_NICHES.map(n => {
+        const sel = pricingState.selectedNiche === n;
+        return `
+          <button type="button" onclick="selectQuoteNiche('${n}')"
+            class="px-3.5 py-2 rounded-xl text-xs font-semibold transition cursor-pointer ${
+              sel
+                ? "bg-indigo-600 text-white shadow"
+                : "bg-slate-100 hover:bg-slate-200 text-slate-700"
+            }">
+            ${n}
+          </button>
+        `;
+      }).join("");
+    }
+
+    function selectQuoteNiche(niche) {
+      pricingState.selectedNiche = niche;
+      renderQuoteNichePills();
+      updateQuoteUI();
+    }
+
+    function selectTargetFounder(idx) {
+      pricingState.targetFounderIndex = idx;
+      const btnH = document.getElementById("selectFounderHarsh");
+      const btnD = document.getElementById("selectFounderDev");
+
+      if (idx === 0) {
+        btnH.className = "py-3 px-4 rounded-xl border-2 border-indigo-600 bg-indigo-50 text-pulse-900 font-bold text-xs sm:text-sm transition cursor-pointer flex items-center justify-center gap-2";
+        btnD.className = "py-3 px-4 rounded-xl border border-slate-200 bg-slate-50 text-slate-600 hover:border-slate-300 font-semibold text-xs sm:text-sm transition cursor-pointer flex items-center justify-center gap-2";
+      } else {
+        btnD.className = "py-3 px-4 rounded-xl border-2 border-indigo-600 bg-indigo-50 text-pulse-900 font-bold text-xs sm:text-sm transition cursor-pointer flex items-center justify-center gap-2";
+        btnH.className = "py-3 px-4 rounded-xl border border-slate-200 bg-slate-50 text-slate-600 hover:border-slate-300 font-semibold text-xs sm:text-sm transition cursor-pointer flex items-center justify-center gap-2";
+      }
+      updateQuoteUI();
+    }
+
+    function updateQuoteUI() {
+      const visitorName = document.getElementById("qVisitorName").value.trim() || "Brand Owner";
+      const bizName = document.getElementById("qBizName").value.trim() || "My Brand";
+      const plan = PRICING_PLANS[pricingState.mode].find(p => p.id === pricingState.selectedPlanId) || PRICING_PLANS[pricingState.mode][0];
+      const selectedAddonObjs = pricingState.selectedAddons.map(id => ADDONS.find(a => a.id === id)).filter(Boolean);
+      const addonTotal = selectedAddonObjs.reduce((s, a) => s + a.price, 0);
+
+      const modeText = pricingState.mode === "buyout" ? "Full Ownership (Buyout)" : "At Rent (Monthly)";
+      const totalStr = pricingState.mode === "buyout"
+        ? `₹${(plan.price + addonTotal).toLocaleString("en-IN")}`
+        : `₹${((plan.setupFee || 2500) + addonTotal).toLocaleString("en-IN")} setup + ₹${plan.price.toLocaleString("en-IN")}/mo`;
+
+      document.getElementById("qPlanSummary").textContent = `${plan.name} (${plan.priceLabel})`;
+      document.getElementById("qAddonsSummary").textContent = selectedAddonObjs.length
+        ? selectedAddonObjs.map(a => a.name).join(", ")
+        : "None selected";
+      document.getElementById("qTotalSummary").textContent = totalStr;
+
+      const founder = AGENCY_CONFIG.founders[pricingState.targetFounderIndex];
+
+      const msg =
+        `Hi ${founder.name} (${AGENCY_CONFIG.agencyName})! ⚡\n` +
+        `I'd like a free custom website & Reel demo:\n\n` +
+        `• Name: ${visitorName}\n` +
+        `• Business: ${bizName}\n` +
+        `• Category: ${pricingState.selectedNiche}\n` +
+        `• Plan: ${modeText} — ${plan.name}\n` +
+        `• Add-Ons: ${selectedAddonObjs.length ? selectedAddonObjs.map(a => a.name).join(", ") : "None"}\n` +
+        `• Estimated Package: ${totalStr}\n\n` +
+        `Let's connect!`;
+
+      document.getElementById("primaryWaBtnText").textContent = `Send Custom Quote to ${founder.name} on WhatsApp`;
+      document.getElementById("primaryWaQuoteBtn").href =
+        `https://wa.me/${founder.whatsapp}?text=${encodeURIComponent(msg)}`;
+    }
+
+    function renderFounderCards() {
+      const container = document.getElementById("founderCardsContainer");
+      container.innerHTML = AGENCY_CONFIG.founders.map(f => {
+        const directMsg = encodeURIComponent(`Hi ${f.name}! I saw ${AGENCY_CONFIG.agencyName} and want to discuss a website & Reel for my brand.`);
+        return `
+          <div class="bg-white border border-slate-200 rounded-3xl p-6 shadow-sm space-y-4">
+            <div class="flex items-center gap-3.5">
+              <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-indigo-600 to-pulse-900 text-emerald-400 font-display font-extrabold text-xl flex items-center justify-center shrink-0 shadow">
+                ${f.initials}
+              </div>
+              <div class="min-w-0">
+                <div class="flex items-center gap-2">
+                  <h4 class="font-display font-extrabold text-lg text-pulse-900">${f.name}</h4>
+                  <span class="inline-flex items-center gap-1 text-[10px] font-bold text-emerald-700 bg-emerald-50 border border-emerald-200 px-2 py-0.5 rounded-full">
+                    <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span> Online
+                  </span>
+                </div>
+                <p class="text-xs text-slate-500">${f.role}</p>
+                <p class="text-xs font-bold text-pulse-900 mt-0.5">${f.phoneDisplay}</p>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-3 gap-2">
+              <a href="https://wa.me/${f.whatsapp}?text=${directMsg}" target="_blank" rel="noopener noreferrer"
+                class="col-span-2 inline-flex items-center justify-center gap-1.5 bg-wa-500 hover:bg-wa-600 text-pulse-950 font-extrabold text-xs py-2.5 px-3 rounded-xl transition">
+                <span>WhatsApp ${f.name}</span>
+              </a>
+              <a href="tel:${f.tel}"
+                class="inline-flex items-center justify-center gap-1 bg-pulse-900 hover:bg-indigo-600 text-white font-bold text-xs py-2.5 px-3 rounded-xl transition">
+                <span>Call Now</span>
+              </a>
+            </div>
+
+            <button type="button" onclick="copyPhoneNumber('${f.phoneDisplay}', '${f.name}')"
+              class="w-full text-xs font-semibold text-slate-600 hover:text-pulse-900 bg-slate-100 hover:bg-slate-200 py-2 rounded-xl transition cursor-pointer">
+              📋 Copy ${f.name}'s Number (${f.phoneDisplay})
+            </button>
+          </div>
+        `;
+      }).join("");
+    }
+
+    function renderFloatingWaWidget() {
+      const list = document.getElementById("floatingWaList");
+      list.innerHTML = AGENCY_CONFIG.founders.map(f => {
+        const msg = encodeURIComponent(`Hi ${f.name}! I visited ${AGENCY_CONFIG.agencyName} and want a free demo for my brand.`);
+        return `
+          <a href="https://wa.me/${f.whatsapp}?text=${msg}" target="_blank" rel="noopener noreferrer"
+            class="flex items-center justify-between p-3 rounded-2xl bg-white border border-slate-200 hover:border-indigo-400 transition group">
+            <div class="flex items-center gap-2.5">
+              <div class="w-9 h-9 rounded-xl bg-pulse-900 text-emerald-400 font-display font-bold text-sm flex items-center justify-center">
+                ${f.initials}
+              </div>
+              <div>
+                <div class="text-xs font-bold text-pulse-900 group-hover:text-indigo-700">Chat with ${f.name}</div>
+                <div class="text-[11px] text-slate-500">${f.phoneDisplay}</div>
+              </div>
+            </div>
+            <span class="text-[11px] font-bold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-lg">Open →</span>
+          </a>
+        `;
+      }).join("");
+    }
+
+    function toggleFloatingWa(forceState) {
+      const popup = document.getElementById("floatingWaPopup");
+      if (typeof forceState === "boolean") {
+        popup.classList.toggle("hidden", !forceState);
+      } else {
+        popup.classList.toggle("hidden");
+      }
+    }
+
+    // =====================================================================
+    // 6. FAQ ACCORDION
+    // =====================================================================
+    function renderFaq() {
+      document.getElementById("faqContainer").innerHTML = FAQ_DATA.map((item, i) => `
+        <div class="bg-white border border-slate-200 rounded-2xl overflow-hidden">
+          <button type="button" onclick="toggleFaq(${i})"
+            class="w-full px-5 py-4 text-left flex items-center justify-between gap-4 hover:bg-slate-50 transition cursor-pointer">
+            <span class="font-display font-bold text-sm sm:text-base text-pulse-900">${item.q}</span>
+            <span id="faqIcon-${i}" class="text-indigo-600 font-bold text-lg transition-transform duration-200">+</span>
+          </button>
+          <div id="faqBody-${i}" class="hidden px-5 pb-4 text-xs sm:text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-3">
+            ${item.a}
+          </div>
+        </div>
+      `).join("");
+    }
+
+    function toggleFaq(index) {
+      const body = document.getElementById(`faqBody-${index}`);
+      const icon = document.getElementById(`faqIcon-${index}`);
+      const isHidden = body.classList.contains("hidden");
+      body.classList.toggle("hidden", !isHidden);
+      icon.textContent = isHidden ? "−" : "+";
+    }
+
+    // =====================================================================
+    // UTILITIES (Clipboard via execCommand + Toast + Escape HTML)
+    // =====================================================================
+    function copyPhoneNumber(phone, name) {
+      const temp = document.createElement("textarea");
+      temp.value = phone;
+      document.body.appendChild(temp);
+      temp.select();
+      try {
+        document.execCommand("copy");
+        showToast(`Copied! ${name}: ${phone}`);
+      } catch (e) {
+        showToast(`${name}: ${phone}`);
+      }
+      document.body.removeChild(temp);
+    }
+
+    let toastTimer;
+    function showToast(msg) {
+      const box = document.getElementById("toastBox");
+      document.getElementById("toastMessage").textContent = msg;
+      box.classList.remove("hidden");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => box.classList.add("hidden"), 2500);
+    }
+
+    function escapeHtml(str) {
+      return str.replace(/[&<>"']/g, m => ({
+        "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+      }[m]));
+    }
+
+    // =====================================================================
+    // INITIALIZE PIXELPULSE APP
+    // =====================================================================
+    window.addEventListener("DOMContentLoaded", () => {
+      document.getElementById("footerYear").textContent = new Date().getFullYear();
+      animateCounters();
+      renderSimBenefits();
+      renderPhoneScreen();
+      updateRoiCalculator();
+      renderPricingCards();
+      renderAddons();
+      renderQuoteNichePills();
+      renderFounderCards();
+      renderFloatingWaWidget();
+      updateEstimateAndQuote();
+      renderFaq();
+    });
+  </script>
+</body>
+</html>
