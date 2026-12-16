@@ -3,81 +3,122 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Meridian — Custom Business Websites & Mobile Booking Pages | Ahmedabad</title>
-  <meta name="description" content="Clean, fast custom websites and mobile booking pages for every local business in Ahmedabad—shops, cafes, salons, clinics, coaching, turfs & gyms." />
+  <title>Meridian — Next-Gen Business Websites & Mobile Booking | Ahmedabad</title>
+  <meta name="description" content="Futuristic, ultra-fast custom websites and mobile booking systems for local businesses in Ahmedabad—shops, cafes, salons, clinics, coaching, turfs & gyms." />
 
   <!-- Open Graph / WhatsApp Preview -->
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://harshvanzara.github.io/pixelpulse/" />
-  <meta property="og:title" content="Meridian — Custom Business Websites (Ahmedabad)" />
-  <meta property="og:description" content="Mobile-first websites with 2-tap WhatsApp ordering & booking for every local business. Packages from ₹3,000 to ₹6,000." />
-  <meta name="theme-color" content="#FAF6EA" />
+  <meta property="og:title" content="Meridian — Next-Gen Business Websites (Ahmedabad)" />
+  <meta property="og:description" content="Mobile-first websites with 2-tap WhatsApp ordering & booking. Packages from ₹3,000 to ₹6,000." />
+  <meta name="theme-color" content="#05070E" />
 
-  <!-- Hand-drawn OMORI-vibe Google Fonts -->
+  <!-- Futuristic Fonts + Professional Cursive Accent (Parisienne) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Architects+Daughter&family=Patrick+Hand&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Parisienne&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
 
   <style>
-    /* Optional: Drop your actual omori.ttf in the repo folder to use it automatically */
-    @font-face {
-      font-family: 'OmoriCustom';
-      src: url('omori.ttf') format('truetype');
-      font-display: swap;
-    }
-
     :root {
-      --cream: #FAF6EA;
-      --cream-deep: #F2ECDA;
-      --sky-soft: #DCEAF5;
-      --sky-mid: #B8D2E6;
-      --slate: #5C7C99;
-      --slate-dark: #46627B;
-      --ink: #181A1E;
-      --ink-soft: #4B5260;
-      --white: #FFFFFF;
+      --bg: #05070E;
+      --bg-elevated: #0B101D;
+      --glass: rgba(15, 23, 42, 0.56);
+      --glass-hover: rgba(22, 33, 58, 0.78);
+      --text: #F8FAFC;
+      --text-secondary: #94A3B8;
+      --text-muted: #64748B;
 
-      --font-sketch: 'OmoriCustom', 'Architects Daughter', 'Patrick Hand', cursive;
-      --font-hand: 'OmoriCustom', 'Patrick Hand', 'Quicksand', sans-serif;
-      --font-clean: 'Quicksand', sans-serif;
+      --cyan: #38BDF8;
+      --indigo: #6366F1;
+      --violet: #818CF8;
+      --emerald: #34D399;
 
-      --border-ink: 2px solid var(--ink);
-      --shadow-paper: 4px 4px 0px var(--ink);
-      --shadow-soft: 0 14px 32px rgba(24, 26, 30, 0.08);
-      --max-w: 1140px;
+      --border: 1px solid rgba(255, 255, 255, 0.08);
+      --border-glow: 1px solid rgba(56, 189, 248, 0.36);
+
+      --font-display: 'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-mono: 'JetBrains Mono', monospace;
+      --font-cursive: 'Parisienne', cursive;
+
+      --radius-md: 14px;
+      --radius-lg: 20px;
+      --radius-xl: 26px;
+      --max-w: 1120px;
     }
 
     * {
       box-sizing: border-box;
       margin: 0;
       padding: 0;
+      -webkit-tap-highlight-color: transparent;
     }
 
     html {
       scroll-behavior: smooth;
-      background-color: var(--cream);
-      color: var(--ink);
-      font-family: var(--font-clean);
+      scroll-padding-top: 88px;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: var(--font-body);
       -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
     }
 
     body {
       overflow-x: hidden;
-      line-height: 1.55;
-      background-color: var(--cream);
-      background-image: radial-gradient(rgba(24, 26, 30, 0.05) 1px, transparent 1px);
-      background-size: 24px 24px;
+      line-height: 1.6;
+      background-color: var(--bg);
+      background-image:
+        radial-gradient(ellipse 75% 45% at 50% -5%, rgba(99, 102, 241, 0.18), transparent 70%),
+        radial-gradient(ellipse 50% 40% at 85% 15%, rgba(56, 189, 248, 0.12), transparent 65%),
+        linear-gradient(rgba(255, 255, 255, 0.022) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.022) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 48px 48px, 48px 48px;
+      background-position: 0 0, 0 0, center top, center top;
     }
 
-    h1, h2, h3, h4, .sketch {
-      font-family: var(--font-sketch);
-      letter-spacing: 0.01em;
+    h1, h2, h3, h4 {
+      font-family: var(--font-display);
+      letter-spacing: -0.03em;
       line-height: 1.12;
-      color: var(--ink);
+      color: var(--text);
     }
 
-    .hand {
-      font-family: var(--font-hand);
+    .mono {
+      font-family: var(--font-mono);
+    }
+
+    .text-gradient {
+      background: linear-gradient(135deg, #FFFFFF 15%, #38BDF8 55%, #818CF8 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    /* Refined Professional Cursive Accent */
+    .cursive-accent {
+      font-family: var(--font-cursive);
+      font-weight: 400;
+      font-size: 1.18em;
+      letter-spacing: 0.01em;
+      line-height: 1;
+      display: inline-block;
+      padding: 0.06em 0.18em 0.1em 0.04em;
+      background: linear-gradient(135deg, #E0F2FE 10%, #38BDF8 55%, #A5B4FC 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      vertical-align: baseline;
+    }
+
+    .cursive-sig {
+      font-family: var(--font-cursive);
+      font-size: 1.38rem;
+      color: var(--cyan);
+      font-weight: 400;
+      display: inline-block;
+      padding: 0 4px;
+      vertical-align: middle;
     }
 
     a {
@@ -85,11 +126,31 @@
       text-decoration: none;
     }
 
+    button:focus-visible,
+    a:focus-visible,
+    input:focus-visible,
+    select:focus-visible {
+      outline: 2px solid var(--cyan);
+      outline-offset: 2px;
+    }
+
     .container {
       width: 100%;
       max-width: var(--max-w);
       margin: 0 auto;
-      padding: 0 20px;
+      padding: 0 22px;
+    }
+
+    /* Smooth Scroll Reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.65s cubic-bezier(0.16, 1, 0.3, 1), transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
     }
 
     /* Header */
@@ -97,12 +158,25 @@
       position: sticky;
       top: 0;
       z-index: 50;
-      background: rgba(250, 246, 234, 0.94);
-      backdrop-filter: blur(10px);
+      background: rgba(5, 7, 14, 0.74);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border-bottom: var(--border);
+    }
+
+    .site-header::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: -1px;
+      height: 1px;
+      background: linear-gradient(90deg, transparent 0%, rgba(56, 189, 248, 0.38) 50%, transparent 100%);
+      pointer-events: none;
     }
 
     .nav-inner {
-      height: 70px;
+      height: 68px;
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -111,30 +185,38 @@
     .brand {
       display: inline-flex;
       align-items: center;
-      gap: 10px;
-      font-family: var(--font-sketch);
-      font-size: 1.45rem;
+      gap: 11px;
+      font-family: var(--font-display);
+      font-size: 1.25rem;
       font-weight: 700;
+      letter-spacing: -0.03em;
+    }
+
+    .brand-mark {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, var(--cyan), var(--indigo));
+      display: grid;
+      place-items: center;
+      color: #05070E;
+      box-shadow: 0 0 20px rgba(56, 189, 248, 0.35);
     }
 
     .nav-links {
       display: none;
-      gap: 24px;
-      font-family: var(--font-hand);
-      font-size: 1.12rem;
-      color: var(--ink-soft);
+      gap: 28px;
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--text-secondary);
+    }
+
+    .nav-links a {
+      transition: color 0.18s ease;
     }
 
     .nav-links a:hover {
-      color: var(--ink);
-      text-decoration: underline wavy var(--slate);
-      text-underline-offset: 5px;
-    }
-
-    .header-wave {
-      width: 100%;
-      height: 12px;
-      display: block;
+      color: var(--text);
     }
 
     /* Buttons */
@@ -143,238 +225,281 @@
       align-items: center;
       justify-content: center;
       gap: 8px;
-      padding: 12px 24px;
-      border-radius: 999px;
-      font-family: var(--font-hand);
-      font-size: 1.12rem;
-      font-weight: 700;
+      padding: 12px 22px;
+      border-radius: 12px;
+      font-family: var(--font-body);
+      font-size: 0.92rem;
+      font-weight: 600;
       cursor: pointer;
-      border: var(--border-ink);
-      transition: transform 0.14s ease, box-shadow 0.14s ease, background 0.18s ease;
+      border: 1px solid transparent;
+      transition: all 0.22s cubic-bezier(0.16, 1, 0.3, 1);
     }
 
-    .btn:hover {
-      transform: translate(-2px, -2px);
-      box-shadow: var(--shadow-paper);
+    .btn-glow {
+      background: linear-gradient(135deg, var(--cyan) 0%, var(--indigo) 100%);
+      color: #05070E;
+      font-weight: 700;
+      box-shadow: 0 0 24px rgba(56, 189, 248, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.45);
     }
 
-    .btn:active {
-      transform: translate(1px, 1px);
-      box-shadow: none;
+    .btn-glow:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 0 36px rgba(56, 189, 248, 0.48), inset 0 1px 0 rgba(255, 255, 255, 0.6);
     }
 
-    .btn-slate {
-      background: var(--slate);
-      color: var(--white);
+    .btn-white {
+      background: #F8FAFC;
+      color: #05070E;
+      font-weight: 600;
     }
 
-    .btn-slate:hover {
-      background: var(--slate-dark);
+    .btn-white:hover {
+      background: #FFFFFF;
+      transform: translateY(-1px);
+      box-shadow: 0 8px 24px rgba(255, 255, 255, 0.14);
     }
 
-    .btn-cream {
-      background: var(--white);
-      color: var(--ink);
+    .btn-glass {
+      background: rgba(255, 255, 255, 0.04);
+      color: var(--text);
+      border: var(--border);
+      backdrop-filter: blur(8px);
     }
 
-    .btn-sky {
-      background: var(--sky-mid);
-      color: var(--ink);
+    .btn-glass:hover {
+      background: rgba(255, 255, 255, 0.09);
+      border-color: rgba(255, 255, 255, 0.22);
+      transform: translateY(-1px);
     }
 
     .btn-sm {
-      padding: 8px 18px;
-      font-size: 1rem;
+      padding: 9px 16px;
+      font-size: 0.85rem;
+      border-radius: 10px;
     }
 
     /* Hero */
     .hero {
-      padding: 46px 0 64px;
+      padding: 54px 0 68px;
     }
 
     .hero-grid {
       display: grid;
       grid-template-columns: 1fr;
-      gap: 44px;
+      gap: 46px;
       align-items: center;
     }
 
-    .doodle-pill {
+    .hud-pill {
       display: inline-flex;
       align-items: center;
-      gap: 8px;
-      background: var(--sky-soft);
-      border: var(--border-ink);
+      gap: 9px;
+      background: rgba(56, 189, 248, 0.08);
+      border: 1px solid rgba(56, 189, 248, 0.25);
       border-radius: 999px;
-      padding: 6px 15px;
-      font-family: var(--font-hand);
-      font-size: 1rem;
-      margin-bottom: 18px;
-      box-shadow: 2px 2px 0 var(--ink);
+      padding: 6px 14px;
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      font-weight: 500;
+      color: var(--cyan);
+      margin-bottom: 22px;
+    }
+
+    .pulse-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--emerald);
+      box-shadow: 0 0 10px var(--emerald);
+      animation: pulseRing 2.2s ease-in-out infinite;
+    }
+
+    @keyframes pulseRing {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.5; transform: scale(1.3); }
     }
 
     .hero h1 {
-      font-size: clamp(2.35rem, 5vw, 3.8rem);
+      font-size: clamp(2.35rem, 5vw, 3.75rem);
+      font-weight: 700;
       margin-bottom: 18px;
     }
 
-    .highlight-word {
-      display: inline-block;
-      background: var(--sky-mid);
-      padding: 2px 12px;
-      border-radius: 14px;
-      border: var(--border-ink);
-      transform: rotate(-1.2deg);
+    .hero-sub {
+      font-size: 1.04rem;
+      color: var(--text-secondary);
+      max-width: 520px;
+      margin-bottom: 28px;
     }
 
-    .hero-sub {
-      font-size: 1.05rem;
-      color: var(--ink-soft);
-      max-width: 530px;
-      margin-bottom: 28px;
+    .hero-sub strong {
+      color: var(--text);
       font-weight: 600;
     }
 
     .hero-actions {
       display: flex;
       flex-wrap: wrap;
-      gap: 14px;
-      margin-bottom: 28px;
+      gap: 12px;
+      margin-bottom: 30px;
     }
 
-    .hero-notes {
+    .hero-telemetry {
       display: flex;
       flex-wrap: wrap;
-      gap: 18px;
-      font-family: var(--font-hand);
-      font-size: 1.08rem;
-      color: var(--ink);
+      gap: 20px;
+      font-family: var(--font-mono);
+      font-size: 0.77rem;
+      color: var(--text-muted);
     }
 
-    .hero-notes span {
+    .hero-telemetry span {
       display: inline-flex;
       align-items: center;
-      gap: 6px;
+      gap: 7px;
     }
 
-    /* Loop-Style Phone Mockup */
+    /* Futuristic Spatial Device Mockup */
     .phone-wrap {
       display: flex;
       justify-content: center;
       position: relative;
     }
 
+    .phone-aura {
+      position: absolute;
+      width: 340px;
+      height: 380px;
+      background: radial-gradient(circle, rgba(56, 189, 248, 0.24) 0%, rgba(99, 102, 241, 0.15) 45%, transparent 72%);
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      filter: blur(26px);
+      z-index: 0;
+      pointer-events: none;
+    }
+
     .phone-frame {
+      position: relative;
+      z-index: 1;
       width: 100%;
-      max-width: 360px;
-      background: var(--ink);
+      max-width: 348px;
+      background: linear-gradient(160deg, rgba(255,255,255,0.16) 0%, rgba(255,255,255,0.03) 100%);
       border-radius: 42px;
-      padding: 11px;
-      box-shadow: 12px 14px 0 rgba(61, 35, 34, 0.16), var(--shadow-soft);
+      padding: 1.5px;
+      box-shadow: 0 32px 72px -15px rgba(0, 0, 0, 0.82);
+    }
+
+    .phone-bezel {
+      background: #070B14;
+      border-radius: 40.5px;
+      padding: 10px;
     }
 
     .phone-screen {
-      background: var(--cream);
-      border-radius: 32px;
+      background: linear-gradient(180deg, #0D1424 0%, #070B14 100%);
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      border-radius: 31px;
       overflow: hidden;
       display: flex;
       flex-direction: column;
-      border: 1px solid rgba(255, 255, 255, 0.15);
     }
 
     .app-top {
-      background: var(--cream);
-      padding: 14px 16px 6px;
-      text-align: center;
-      position: relative;
+      background: rgba(255, 255, 255, 0.02);
+      padding: 12px 18px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
     }
 
     .app-notch {
-      width: 88px;
-      height: 18px;
-      background: var(--ink);
+      width: 82px;
+      height: 19px;
+      background: #030509;
+      border: 1px solid rgba(255, 255, 255, 0.06);
       border-radius: 999px;
-      margin: 0 auto 8px;
+      margin: 0 auto 10px;
+    }
+
+    .app-topbar-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
     }
 
     .app-brand {
-      font-family: var(--font-sketch);
-      font-size: 1.25rem;
-      color: var(--slate-dark);
+      font-family: var(--font-display);
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--text);
     }
 
-    .app-wave {
-      width: 100%;
-      height: 14px;
-      display: block;
+    .app-badge {
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      color: var(--cyan);
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.25);
+      padding: 2px 8px;
+      border-radius: 999px;
     }
 
     .app-body {
-      padding: 10px 14px 14px;
+      padding: 16px;
     }
 
-    .app-greeting-row {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-bottom: 10px;
+    .app-greeting {
+      margin-bottom: 14px;
     }
 
     .app-greeting small {
       display: block;
-      font-family: var(--font-hand);
-      font-size: 0.9rem;
-      color: var(--ink-soft);
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: var(--text-muted);
+      margin-bottom: 2px;
     }
 
     .app-greeting strong {
-      font-family: var(--font-sketch);
-      font-size: 1.05rem;
-    }
-
-    .progress-circle {
-      width: 38px;
-      height: 38px;
-      border-radius: 50%;
-      background: var(--sky-soft);
-      border: 1.5px solid var(--ink);
-      display: grid;
-      place-items: center;
-      font-family: var(--font-hand);
-      font-size: 0.85rem;
+      font-family: var(--font-display);
+      font-size: 1.06rem;
       font-weight: 700;
+      color: var(--text);
     }
 
     .niche-pills {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
-      gap: 6px;
-      margin-bottom: 12px;
+      gap: 5px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      padding: 4px;
+      border-radius: 11px;
+      margin-bottom: 14px;
     }
 
     .niche-btn {
-      font-family: var(--font-hand);
-      font-size: 0.95rem;
-      font-weight: 700;
-      padding: 5px 4px;
-      border-radius: 10px;
-      border: 1.5px solid var(--ink);
-      background: var(--white);
-      color: var(--ink);
+      font-family: var(--font-body);
+      font-size: 0.77rem;
+      font-weight: 600;
+      padding: 6px 4px;
+      border-radius: 8px;
+      border: none;
+      background: transparent;
+      color: var(--text-secondary);
       cursor: pointer;
-      transition: 0.15s ease;
+      transition: all 0.18s ease;
     }
 
     .niche-btn.active {
-      background: var(--slate);
-      color: var(--white);
-      box-shadow: 2px 2px 0 var(--ink);
+      background: linear-gradient(135deg, rgba(56, 189, 248, 0.22), rgba(99, 102, 241, 0.22));
+      color: #FFFFFF;
+      box-shadow: inset 0 0 0 1px rgba(56, 189, 248, 0.42);
     }
 
     .loop-panel {
-      background: var(--sky-soft);
-      border: 1.5px solid var(--ink);
-      border-radius: 18px;
+      background: rgba(255, 255, 255, 0.025);
+      border: 1px solid rgba(255, 255, 255, 0.07);
+      border-radius: 16px;
       padding: 12px;
       margin-bottom: 12px;
     }
@@ -387,18 +512,20 @@
     }
 
     .lp-title {
-      font-family: var(--font-sketch);
-      font-size: 1rem;
+      font-family: var(--font-mono);
+      font-size: 0.73rem;
+      color: var(--text-muted);
     }
 
     .lp-price {
-      background: var(--white);
-      border: 1.5px solid var(--ink);
+      background: rgba(56, 189, 248, 0.14);
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      color: var(--cyan);
       border-radius: 999px;
       padding: 2px 9px;
-      font-family: var(--font-hand);
-      font-size: 0.9rem;
-      font-weight: 700;
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      font-weight: 600;
     }
 
     .slot-list {
@@ -408,117 +535,126 @@
 
     .slot-row {
       width: 100%;
-      background: rgba(255, 255, 255, 0.78);
-      border: 1.5px solid var(--ink);
-      border-radius: 11px;
-      padding: 8px 10px;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.07);
+      border-radius: 10px;
+      padding: 9px 11px;
       display: flex;
       align-items: center;
-      gap: 9px;
-      font-family: var(--font-hand);
-      font-size: 0.98rem;
-      color: var(--ink);
+      gap: 10px;
+      font-family: var(--font-body);
+      font-size: 0.83rem;
+      font-weight: 500;
+      color: var(--text-secondary);
       cursor: pointer;
       text-align: left;
-      transition: 0.14s ease;
+      transition: all 0.18s ease;
     }
 
     .slot-row.selected {
-      background: var(--white);
-      box-shadow: 2px 2px 0 var(--ink);
+      border-color: rgba(56, 189, 248, 0.45);
+      background: rgba(56, 189, 248, 0.1);
+      color: var(--text);
+      font-weight: 600;
     }
 
     .slot-circle {
       width: 16px;
       height: 16px;
       border-radius: 50%;
-      border: 1.5px solid var(--ink);
+      border: 1.5px solid rgba(255, 255, 255, 0.25);
       display: grid;
       place-items: center;
       flex-shrink: 0;
-      background: var(--white);
+      font-size: 0.62rem;
+      transition: all 0.18s ease;
     }
 
     .slot-row.selected .slot-circle {
-      background: var(--slate);
-      color: var(--white);
+      background: var(--cyan);
+      border-color: var(--cyan);
+      color: #05070E;
+      font-weight: 800;
     }
 
     .wa-slip {
-      background: var(--white);
-      border: 1.5px dashed var(--ink);
-      border-radius: 12px;
-      padding: 8px 10px;
-      font-family: var(--font-hand);
-      font-size: 0.92rem;
-      margin-bottom: 10px;
+      background: rgba(52, 211, 153, 0.1);
+      border: 1px solid rgba(52, 211, 153, 0.35);
+      color: #6EE7B7;
+      border-radius: 10px;
+      padding: 9px 11px;
+      font-size: 0.77rem;
+      line-height: 1.4;
+      margin-bottom: 12px;
       display: none;
+      animation: slipIn 0.28s cubic-bezier(0.16, 1, 0.3, 1);
     }
 
-    .phone-dock {
-      margin: 4px 10px 12px;
-      background: var(--ink);
-      border-radius: 20px;
-      height: 50px;
-      padding: 0 18px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      position: relative;
-      color: rgba(255, 255, 255, 0.78);
+    @keyframes slipIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
     }
 
-    .dock-plus {
-      width: 44px;
-      height: 44px;
-      border-radius: 50%;
-      background: var(--slate);
-      border: 2.5px solid var(--cream);
-      color: var(--white);
-      display: grid;
-      place-items: center;
-      position: relative;
-      top: -14px;
+    .phone-cta {
+      width: 100%;
+      background: linear-gradient(135deg, var(--cyan), var(--indigo));
+      color: #05070E;
+      border: none;
+      border-radius: 12px;
+      padding: 11px;
+      font-family: var(--font-body);
+      font-size: 0.84rem;
+      font-weight: 700;
       cursor: pointer;
-      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
-      transition: transform 0.15s ease;
+      transition: transform 0.15s ease, opacity 0.15s ease;
     }
 
-    .dock-plus:hover {
-      transform: scale(1.07);
+    .phone-cta:hover {
+      opacity: 0.94;
+      transform: translateY(-1px);
     }
 
-    /* Ahmedabad Local Marquee */
+    .phone-cta:active {
+      transform: translateY(0);
+    }
+
+    /* Futuristic Ticker */
     .marquee-strip {
-      background: var(--sky-soft);
-      border-top: var(--border-ink);
-      border-bottom: var(--border-ink);
-      padding: 12px 0;
+      background: rgba(255, 255, 255, 0.02);
+      border-top: var(--border);
+      border-bottom: var(--border);
+      padding: 13px 0;
       overflow: hidden;
     }
 
     .marquee-track {
       display: flex;
       width: max-content;
-      animation: marqueeScroll 28s linear infinite;
+      animation: marqueeScroll 32s linear infinite;
+    }
+
+    .marquee-strip:hover .marquee-track {
+      animation-play-state: paused;
     }
 
     .marquee-group {
       display: flex;
       align-items: center;
-      gap: 24px;
-      padding-right: 24px;
-      font-family: var(--font-sketch);
-      font-size: 1rem;
-      color: var(--ink);
+      gap: 28px;
+      padding-right: 28px;
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      font-weight: 500;
+      letter-spacing: 0.1em;
+      color: var(--text-muted);
     }
 
     .m-dot {
-      width: 7px;
-      height: 7px;
+      width: 4px;
+      height: 4px;
       border-radius: 50%;
-      background: var(--slate);
-      border: 1.5px solid var(--ink);
+      background: var(--cyan);
+      opacity: 0.55;
     }
 
     @keyframes marqueeScroll {
@@ -533,116 +669,93 @@
 
     .sec-head {
       text-align: center;
-      max-width: 680px;
+      max-width: 650px;
       margin: 0 auto 44px;
     }
 
     .sec-tag {
       display: inline-block;
-      font-family: var(--font-hand);
-      font-size: 1.05rem;
-      background: var(--sky-soft);
-      border: 1.5px solid var(--ink);
-      padding: 3px 14px;
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--cyan);
+      background: rgba(56, 189, 248, 0.08);
+      border: 1px solid rgba(56, 189, 248, 0.24);
+      padding: 4px 12px;
       border-radius: 999px;
-      margin-bottom: 12px;
+      margin-bottom: 14px;
     }
 
     .sec-head h2 {
-      font-size: clamp(1.95rem, 3.8vw, 2.8rem);
+      font-size: clamp(1.9rem, 3.6vw, 2.6rem);
+      font-weight: 700;
       margin-bottom: 12px;
     }
 
     .sec-head p {
-      color: var(--ink-soft);
-      font-weight: 600;
+      color: var(--text-secondary);
+      font-size: 0.98rem;
     }
 
-    .grid-3 {
+    /* 3-Step Workflow Strip */
+    .steps-bar {
       display: grid;
       grid-template-columns: 1fr;
-      gap: 22px;
+      gap: 16px;
+      margin-bottom: 34px;
     }
 
-    .grid-2 {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 22px;
-    }
-
-    .grid-4 {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 18px;
-    }
-
-    .paper-card {
-      background: var(--white);
-      border: var(--border-ink);
-      border-radius: 24px;
-      padding: 26px;
-      box-shadow: var(--shadow-paper);
-      transition: transform 0.18s ease;
-    }
-
-    .paper-card:hover {
-      transform: translate(-2px, -3px);
-    }
-
-    .paper-card.sky { background: var(--sky-soft); }
-    .paper-card.cream { background: var(--cream-deep); }
-
-    .step-badge {
-      display: inline-block;
-      font-family: var(--font-sketch);
-      font-size: 0.95rem;
-      background: var(--slate);
-      color: var(--white);
-      border: 1.5px solid var(--ink);
-      border-radius: 10px;
-      padding: 4px 11px;
-      margin-bottom: 14px;
-    }
-
-    .paper-card h3 {
-      font-size: 1.38rem;
-      margin-bottom: 10px;
-    }
-
-    .paper-card p {
-      color: var(--ink-soft);
-      font-weight: 600;
-      font-size: 0.96rem;
-    }
-
-    /* Before vs After Comparison */
-    .cmp-list {
-      list-style: none;
-      display: grid;
-      gap: 12px;
-      margin-top: 16px;
-      font-weight: 600;
-      color: var(--ink-soft);
-    }
-
-    .cmp-list li {
+    .step-pill {
+      background: var(--glass);
+      border: var(--border);
+      border-radius: var(--radius-md);
+      padding: 20px;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05);
       display: flex;
       align-items: flex-start;
-      gap: 10px;
+      gap: 14px;
+      transition: border-color 0.2s ease, transform 0.2s ease;
     }
 
-    .cmp-list strong {
-      color: var(--ink);
+    .step-pill:hover {
+      border-color: rgba(56, 189, 248, 0.28);
+      transform: translateY(-2px);
     }
 
-    /* Interactive Live Style Switcher */
+    .step-num {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.28);
+      color: var(--cyan);
+      font-family: var(--font-mono);
+      font-size: 0.82rem;
+      font-weight: 600;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .step-pill h3 {
+      font-size: 1.02rem;
+      margin-bottom: 4px;
+    }
+
+    .step-pill p {
+      font-size: 0.87rem;
+      color: var(--text-secondary);
+    }
+
+    /* Interactive Style Lab */
     .style-lab {
-      background: var(--white);
-      border: var(--border-ink);
-      border-radius: 28px;
+      background: var(--glass);
+      border: var(--border);
+      border-radius: var(--radius-xl);
       padding: 28px 22px;
-      box-shadow: var(--shadow-paper);
-      margin-bottom: 36px;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08), 0 24px 48px -12px rgba(0, 0, 0, 0.5);
       display: grid;
       grid-template-columns: 1fr;
       gap: 28px;
@@ -653,118 +766,55 @@
       display: grid;
       grid-template-columns: repeat(2, 1fr);
       gap: 10px;
-      margin-top: 18px;
+      margin-top: 20px;
     }
 
     .vibe-btn {
       display: flex;
       align-items: center;
       gap: 10px;
-      padding: 10px 12px;
-      border-radius: 14px;
-      border: var(--border-ink);
-      background: var(--cream);
-      font-family: var(--font-hand);
-      font-size: 1.02rem;
-      font-weight: 700;
+      padding: 11px 13px;
+      border-radius: 12px;
+      border: var(--border);
+      background: rgba(255, 255, 255, 0.03);
+      font-family: var(--font-body);
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--text-secondary);
       cursor: pointer;
       text-align: left;
-      transition: 0.15s ease;
+      transition: all 0.18s ease;
+    }
+
+    .vibe-btn:hover {
+      background: rgba(255, 255, 255, 0.06);
+      color: var(--text);
     }
 
     .vibe-btn.active {
-      background: var(--sky-soft);
-      box-shadow: 3px 3px 0 var(--ink);
+      background: rgba(56, 189, 248, 0.1);
+      color: var(--text);
+      border-color: rgba(56, 189, 248, 0.45);
     }
 
     .vibe-swatch {
-      width: 22px;
-      height: 22px;
+      width: 16px;
+      height: 16px;
       border-radius: 50%;
-      border: 1.5px solid var(--ink);
+      border: 1px solid rgba(255, 255, 255, 0.25);
       flex-shrink: 0;
     }
 
     .live-preview-browser {
-      border: var(--border-ink);
-      border-radius: 22px;
+      border: var(--border);
+      border-radius: var(--radius-lg);
       overflow: hidden;
-      box-shadow: 4px 4px 0 var(--ink);
-      transition: background 0.25s ease, color 0.25s ease;
-    }
-
-    .lpb-body {
-      padding: 24px 20px;
-      transition: background 0.25s ease, color 0.25s ease;
-    }
-
-    .lpb-badge {
-      display: inline-block;
-      border: 1.5px solid currentColor;
-      border-radius: 999px;
-      padding: 2px 11px;
-      font-family: var(--font-hand);
-      font-size: 0.9rem;
-      margin-bottom: 10px;
-    }
-
-    .lpb-title {
-      font-family: var(--font-sketch);
-      font-size: 1.55rem;
-      margin-bottom: 8px;
-    }
-
-    .lpb-desc {
-      font-size: 0.94rem;
-      font-weight: 600;
-      opacity: 0.88;
-      margin-bottom: 16px;
-    }
-
-    .lpb-items {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 10px;
-      margin-bottom: 16px;
-    }
-
-    .lpb-card {
-      border: 1.5px solid currentColor;
-      border-radius: 12px;
-      padding: 10px;
-      font-family: var(--font-hand);
-      font-size: 0.98rem;
-    }
-
-    .lpb-btn {
-      display: inline-block;
-      padding: 8px 18px;
-      border-radius: 999px;
-      border: 1.5px solid #181A1E;
-      font-family: var(--font-hand);
-      font-size: 1rem;
-      font-weight: 700;
-    }
-
-    /* Website Preview Mockup Cards */
-    .web-card {
-      background: var(--white);
-      border: var(--border-ink);
-      border-radius: 26px;
-      overflow: hidden;
-      box-shadow: var(--shadow-paper);
-      display: flex;
-      flex-direction: column;
-      transition: transform 0.18s ease;
-    }
-
-    .web-card:hover {
-      transform: translate(-2px, -3px);
+      box-shadow: 0 20px 44px rgba(0, 0, 0, 0.55);
     }
 
     .browser-bar {
-      background: var(--cream-deep);
-      border-bottom: var(--border-ink);
+      background: #0D1322;
+      border-bottom: var(--border);
       padding: 10px 14px;
       display: flex;
       align-items: center;
@@ -773,277 +823,326 @@
 
     .browser-dots {
       display: flex;
-      gap: 5px;
+      gap: 6px;
     }
 
     .browser-dots span {
       width: 9px;
       height: 9px;
       border-radius: 50%;
-      border: 1.5px solid var(--ink);
-      background: var(--white);
+      background: rgba(255, 255, 255, 0.16);
     }
 
     .browser-url {
       flex: 1;
-      background: var(--white);
-      border: 1.5px solid var(--ink);
-      border-radius: 999px;
-      padding: 2px 10px;
-      font-family: var(--font-hand);
-      font-size: 0.88rem;
-      color: var(--ink-soft);
+      background: rgba(255, 255, 255, 0.04);
+      border: var(--border);
+      border-radius: 8px;
+      padding: 4px 12px;
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      color: var(--text-secondary);
       white-space: nowrap;
       overflow: hidden;
       text-overflow: ellipsis;
     }
 
-    .web-canvas {
-      padding: 18px;
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-      border-bottom: var(--border-ink);
-      min-height: 220px;
-      justify-content: space-between;
+    .lpb-body {
+      padding: 28px 24px;
+      position: relative;
+      transition: background-color 0.35s ease, color 0.35s ease;
     }
 
-    .wc-shop { background: var(--sky-soft); }
-    .wc-cafe { background: var(--cream-deep); }
-    .wc-booking { background: var(--sky-mid); }
-
-    .mini-hero-box {
-      background: var(--white);
-      border: var(--border-ink);
-      border-radius: 16px;
-      padding: 14px;
-      box-shadow: 3px 3px 0 var(--ink);
-    }
-
-    .mini-hero-box small {
-      display: block;
-      font-family: var(--font-hand);
-      font-size: 0.9rem;
-      color: var(--slate-dark);
-      margin-bottom: 3px;
-    }
-
-    .mini-hero-box h4 {
-      font-size: 1.15rem;
-    }
-
-    .mini-item-row {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      background: rgba(255, 255, 255, 0.85);
-      border: 1.5px solid var(--ink);
-      border-radius: 12px;
-      padding: 8px 12px;
-      font-family: var(--font-hand);
-      font-size: 0.98rem;
-    }
-
-    .mini-cta-pill {
-      background: var(--slate);
-      color: var(--white);
-      border: 1.5px solid var(--ink);
+    .lpb-badge {
+      display: inline-block;
+      border: 1px solid currentColor;
+      opacity: 0.75;
       border-radius: 999px;
-      padding: 3px 12px;
-      font-size: 0.88rem;
-      font-weight: 700;
-    }
-
-    .web-notes {
-      padding: 18px 20px;
-      display: grid;
-      gap: 7px;
-      font-size: 0.92rem;
-      color: var(--ink-soft);
-      font-weight: 600;
-    }
-
-    .web-notes strong {
-      color: var(--ink);
-      font-family: var(--font-hand);
-      font-size: 1.05rem;
-    }
-
-    /* 8 Features Grid */
-    .feat-box {
-      background: var(--white);
-      border: var(--border-ink);
-      border-radius: 20px;
-      padding: 20px;
-      box-shadow: 3px 3px 0 var(--ink);
-    }
-
-    .feat-icon {
-      width: 40px;
-      height: 40px;
-      border-radius: 12px;
-      background: var(--sky-soft);
-      border: 1.5px solid var(--ink);
-      display: grid;
-      place-items: center;
+      padding: 3px 11px;
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
       margin-bottom: 12px;
-      color: var(--ink);
     }
 
-    .feat-box h4 {
-      font-size: 1.12rem;
-      margin-bottom: 6px;
+    .lpb-title {
+      font-family: var(--font-display);
+      font-size: 1.45rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+      transition: color 0.35s ease;
     }
 
-    .feat-box p {
+    .lpb-desc {
       font-size: 0.9rem;
-      color: var(--ink-soft);
+      opacity: 0.84;
+      margin-bottom: 18px;
+    }
+
+    .lpb-items {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+
+    .lpb-card {
+      border: 1px solid rgba(148, 163, 184, 0.28);
+      border-radius: 10px;
+      padding: 10px 12px;
+      font-size: 0.81rem;
       font-weight: 600;
     }
 
-    /* Business Category Cards */
-    .niche-card {
-      background: var(--white);
-      border: var(--border-ink);
-      border-radius: 24px;
-      padding: 24px;
-      box-shadow: var(--shadow-paper);
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 14px;
-    }
-
-    .niche-top {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-start;
-      gap: 12px;
-    }
-
-    .niche-tag {
-      background: var(--sky-soft);
-      border: 1.5px solid var(--ink);
+    .lpb-btn {
+      display: inline-block;
+      padding: 9px 18px;
       border-radius: 10px;
-      padding: 5px 12px;
-      font-family: var(--font-hand);
-      font-size: 0.95rem;
-      font-weight: 700;
-      white-space: nowrap;
+      font-size: 0.84rem;
+      font-weight: 600;
+      transition: background-color 0.3s ease, color 0.3s ease;
     }
 
-    /* ROI Timer Card */
-    .timer-shell {
-      background: var(--white);
-      border: var(--border-ink);
-      border-radius: 28px;
-      padding: 30px 24px;
-      box-shadow: var(--shadow-paper);
+    /* Bento Grid with Subtle Radial Spotlight */
+    .bento-grid {
       display: grid;
       grid-template-columns: 1fr;
-      gap: 28px;
-      align-items: center;
+      gap: 18px;
     }
 
-    .timer-box {
-      background: var(--sky-soft);
-      border: var(--border-ink);
-      border-radius: 22px;
-      padding: 26px 20px;
-      text-align: center;
+    .bento-card {
+      position: relative;
+      overflow: hidden;
+      background: var(--glass);
+      border: var(--border);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05);
+      transition: transform 0.24s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.24s ease, background 0.24s ease;
     }
 
-    .timer-num {
-      font-family: var(--font-sketch);
-      font-size: clamp(2.2rem, 4.5vw, 3.1rem);
-      color: var(--ink);
-      margin: 6px 0;
+    .bento-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(280px circle at var(--mx, 50%) var(--my, 50%), rgba(56, 189, 248, 0.12), transparent 65%);
+      opacity: 0;
+      transition: opacity 0.25s ease;
+      pointer-events: none;
     }
 
-    .range-group {
-      margin-top: 18px;
+    .bento-card:hover::before {
+      opacity: 1;
     }
 
-    .range-label {
+    .bento-card:hover {
+      transform: translateY(-3px);
+      background: var(--glass-hover);
+      border-color: rgba(56, 189, 248, 0.32);
+    }
+
+    .bento-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 11px;
+      background: linear-gradient(135deg, rgba(56, 189, 248, 0.16), rgba(99, 102, 241, 0.16));
+      border: 1px solid rgba(56, 189, 248, 0.25);
+      color: var(--cyan);
+      display: grid;
+      place-items: center;
+      margin-bottom: 16px;
+    }
+
+    .bento-card h3 {
+      font-size: 1.1rem;
+      margin-bottom: 8px;
+    }
+
+    .bento-card p {
+      font-size: 0.89rem;
+      color: var(--text-secondary);
+    }
+
+    .niche-pills-row {
       display: flex;
-      justify-content: space-between;
-      font-family: var(--font-hand);
-      font-size: 1.12rem;
-      margin-bottom: 6px;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 28px;
     }
 
-    input[type="range"] {
-      width: 100%;
-      accent-color: var(--slate);
-      cursor: pointer;
+    .niche-chip {
+      background: rgba(255, 255, 255, 0.03);
+      border: var(--border);
+      border-radius: 999px;
+      padding: 8px 16px;
+      font-size: 0.83rem;
+      font-weight: 500;
+      color: var(--text-secondary);
+      transition: border-color 0.2s ease, color 0.2s ease;
+    }
+
+    .niche-chip:hover {
+      border-color: rgba(56, 189, 248, 0.3);
+      color: var(--text);
     }
 
     /* Pricing */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
     .price-card {
-      background: var(--white);
-      border: var(--border-ink);
-      border-radius: 26px;
+      background: var(--glass);
+      border: var(--border);
+      border-radius: var(--radius-xl);
       padding: 28px;
-      box-shadow: var(--shadow-paper);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06);
       display: flex;
       flex-direction: column;
       justify-content: space-between;
       position: relative;
+      transition: transform 0.22s ease, border-color 0.22s ease;
+    }
+
+    .price-card:hover {
+      transform: translateY(-2px);
     }
 
     .price-card.featured {
-      background: var(--sky-soft);
+      background: linear-gradient(180deg, rgba(17, 26, 48, 0.92) 0%, rgba(10, 15, 28, 0.96) 100%);
+      border: 1px solid rgba(56, 189, 248, 0.45);
+      box-shadow: 0 0 42px -10px rgba(56, 189, 248, 0.24), inset 0 1px 0 rgba(255, 255, 255, 0.14);
     }
 
-    .pop-sticker {
+    .pop-badge {
       position: absolute;
-      top: -14px;
-      right: 20px;
-      background: var(--slate);
-      color: var(--white);
-      border: var(--border-ink);
+      top: 20px;
+      right: 22px;
+      background: linear-gradient(135deg, var(--cyan), var(--indigo));
+      color: #05070E;
       border-radius: 999px;
-      padding: 3px 14px;
-      font-family: var(--font-hand);
-      font-size: 0.95rem;
-      font-weight: 700;
-      transform: rotate(2deg);
+      padding: 4px 12px;
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      font-weight: 600;
     }
 
     .price-num {
-      font-family: var(--font-sketch);
-      font-size: 2.25rem;
-      margin: 12px 0 6px;
+      font-family: var(--font-display);
+      font-size: 2.35rem;
+      font-weight: 700;
+      margin: 16px 0 6px;
+      letter-spacing: -0.03em;
     }
 
     .price-num small {
-      font-family: var(--font-hand);
-      font-size: 1rem;
-      color: var(--ink-soft);
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+      font-weight: 500;
+      color: var(--text-muted);
     }
 
     .clean-list {
       list-style: none;
       display: grid;
-      gap: 10px;
-      margin: 18px 0 26px;
-      font-weight: 600;
-      font-size: 0.95rem;
+      gap: 11px;
+      margin: 20px 0 28px;
+      font-size: 0.89rem;
+      color: var(--text-secondary);
+    }
+
+    .price-card.featured .clean-list {
+      color: #CBD5E1;
     }
 
     .clean-list li {
       display: flex;
       align-items: center;
-      gap: 9px;
+      gap: 10px;
     }
 
-    /* Interactive Demo Request Builder */
+    .check-svg {
+      color: var(--cyan);
+      flex-shrink: 0;
+    }
+
+    /* Compact ROI Bar */
+    .roi-bar {
+      margin-top: 26px;
+      background: var(--glass);
+      border: var(--border);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+      align-items: center;
+    }
+
+    .roi-sliders {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    .range-label {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.84rem;
+      color: var(--text-secondary);
+      margin-bottom: 6px;
+    }
+
+    .range-label strong {
+      font-family: var(--font-mono);
+      color: var(--text);
+    }
+
+    input[type="range"] {
+      width: 100%;
+      accent-color: var(--cyan);
+      cursor: pointer;
+    }
+
+    .roi-result {
+      background: rgba(56, 189, 248, 0.08);
+      border: 1px solid rgba(56, 189, 248, 0.25);
+      border-radius: var(--radius-md);
+      padding: 16px 20px;
+      text-align: center;
+    }
+
+    .roi-result small {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: var(--cyan);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    .roi-num {
+      font-family: var(--font-display);
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--text);
+      margin: 2px 0;
+    }
+
+    .roi-result span {
+      font-size: 0.78rem;
+      color: var(--text-secondary);
+    }
+
+    /* Demo Request Builder */
     .demo-builder {
-      background: var(--cream-deep);
-      border: var(--border-ink);
-      border-radius: 28px;
+      background: linear-gradient(145deg, rgba(15, 23, 42, 0.75), rgba(10, 14, 26, 0.9));
+      border: 1px solid rgba(56, 189, 248, 0.22);
+      border-radius: var(--radius-xl);
       padding: 32px 24px;
-      box-shadow: 6px 6px 0 var(--ink);
+      box-shadow: 0 24px 60px -15px rgba(0, 0, 0, 0.65), inset 0 1px 0 rgba(255, 255, 255, 0.08);
       display: grid;
       grid-template-columns: 1fr;
       gap: 28px;
@@ -1057,49 +1156,65 @@
 
     .field-label {
       display: block;
-      font-family: var(--font-hand);
-      font-size: 1.05rem;
-      margin-bottom: 5px;
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      color: var(--text-secondary);
+      margin-bottom: 6px;
     }
 
-    .ink-input {
+    .clean-input {
       width: 100%;
-      padding: 11px 14px;
-      border-radius: 14px;
-      border: var(--border-ink);
-      background: var(--white);
-      font-family: var(--font-clean);
-      font-size: 0.98rem;
-      font-weight: 600;
-      color: var(--ink);
+      padding: 12px 14px;
+      border-radius: 10px;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      background: rgba(5, 7, 14, 0.65);
+      font-family: var(--font-body);
+      font-size: 0.92rem;
+      font-weight: 500;
+      color: var(--text);
       outline: none;
+      transition: border-color 0.16s ease, box-shadow 0.16s ease;
     }
 
-    .ink-input:focus {
-      box-shadow: 3px 3px 0 var(--ink);
+    .clean-input::placeholder {
+      color: var(--text-muted);
+    }
+
+    .clean-input:focus {
+      border-color: var(--cyan);
+      box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.15);
+    }
+
+    .clean-input option {
+      background: #0B101D;
+      color: var(--text);
     }
 
     .builder-btns {
       display: flex;
       flex-wrap: wrap;
-      gap: 12px;
+      gap: 10px;
       margin-top: 6px;
     }
 
-    /* FAQ */
+    /* Silky Smooth CSS-Grid FAQ Accordion */
     .faq-wrap {
-      max-width: 780px;
+      max-width: 760px;
       margin: 0 auto;
       display: grid;
-      gap: 12px;
+      gap: 10px;
     }
 
     .faq-item {
-      background: var(--white);
-      border: var(--border-ink);
-      border-radius: 18px;
+      background: var(--glass);
+      border: var(--border);
+      border-radius: var(--radius-md);
       overflow: hidden;
-      box-shadow: 3px 3px 0 var(--ink);
+      transition: border-color 0.2s ease;
+    }
+
+    .faq-item.open {
+      border-color: rgba(56, 189, 248, 0.35);
     }
 
     .faq-q {
@@ -1108,104 +1223,122 @@
       border: none;
       padding: 18px 20px;
       text-align: left;
-      font-family: var(--font-sketch);
-      font-size: 1.12rem;
-      color: var(--ink);
+      font-family: var(--font-display);
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--text);
       display: flex;
       justify-content: space-between;
       align-items: center;
       cursor: pointer;
     }
 
+    .faq-q span {
+      font-family: var(--font-mono);
+      font-size: 1.15rem;
+      color: var(--cyan);
+      transition: transform 0.25s ease;
+    }
+
+    .faq-item.open .faq-q span {
+      transform: rotate(45deg);
+    }
+
     .faq-a {
-      max-height: 0;
-      overflow: hidden;
-      transition: max-height 0.25s ease;
-      padding: 0 20px;
-      color: var(--ink-soft);
-      font-weight: 600;
-      font-size: 0.95rem;
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 0.3s cubic-bezier(0.16, 1, 0.3, 1);
     }
 
     .faq-item.open .faq-a {
-      max-height: 200px;
+      grid-template-rows: 1fr;
+    }
+
+    .faq-a-inner {
+      overflow: hidden;
+      padding: 0 20px;
+      color: var(--text-secondary);
+      font-size: 0.91rem;
+    }
+
+    .faq-a-inner p {
       padding-bottom: 18px;
     }
 
     /* Final CTA */
     .cta-box {
-      background: var(--sky-mid);
-      border: var(--border-ink);
-      border-radius: 30px;
-      padding: 46px 24px;
+      background: radial-gradient(circle at 50% 0%, rgba(56, 189, 248, 0.16), transparent 65%), var(--bg-elevated);
+      border: 1px solid rgba(56, 189, 248, 0.25);
+      border-radius: var(--radius-xl);
+      padding: 48px 24px;
       text-align: center;
-      box-shadow: 6px 6px 0 var(--ink);
+      box-shadow: 0 24px 60px -15px rgba(0, 0, 0, 0.65);
     }
 
     .cta-box h2 {
-      font-size: clamp(1.9rem, 4vw, 2.8rem);
+      font-size: clamp(1.85rem, 3.6vw, 2.55rem);
       margin-bottom: 12px;
     }
 
     .cta-box p {
-      max-width: 540px;
-      margin: 0 auto 26px;
-      font-weight: 600;
-      color: var(--ink);
+      color: var(--text-secondary);
+      max-width: 520px;
+      margin: 0 auto 28px;
+      font-size: 0.96rem;
     }
 
     .partner-cta-row {
       display: flex;
       flex-wrap: wrap;
       justify-content: center;
-      gap: 14px;
+      gap: 12px;
     }
 
     footer {
-      border-top: var(--border-ink);
-      background: var(--cream-deep);
-      padding: 32px 0 96px;
+      border-top: var(--border);
+      background: rgba(5, 7, 14, 0.9);
+      padding: 28px 0 92px;
       text-align: center;
-      font-family: var(--font-hand);
-      font-size: 1.05rem;
+      font-size: 0.85rem;
+      color: var(--text-muted);
     }
 
-    /* Mobile Bottom Dock */
+    footer strong {
+      color: var(--text);
+    }
+
+    /* Mobile Bottom Action Bar */
     .mobile-dock {
       position: fixed;
-      bottom: 12px;
+      bottom: 14px;
       left: 16px;
       right: 16px;
       z-index: 60;
-      background: var(--ink);
-      border-radius: 22px;
-      height: 58px;
-      padding: 0 22px;
+      background: rgba(11, 16, 29, 0.88);
+      backdrop-filter: blur(14px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 16px;
+      height: 56px;
+      padding: 0 18px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      color: var(--white);
-      box-shadow: 0 12px 28px rgba(24, 26, 30, 0.3);
+      box-shadow: 0 14px 30px rgba(0, 0, 0, 0.6);
     }
 
     .mobile-dock a.dock-link {
-      font-family: var(--font-hand);
-      font-size: 1rem;
-      color: rgba(255, 255, 255, 0.85);
+      font-size: 0.84rem;
+      font-weight: 500;
+      color: var(--text-secondary);
     }
 
     .mobile-dock .dock-center-btn {
-      background: var(--slate);
-      color: var(--white);
-      border: 3px solid var(--cream);
-      border-radius: 999px;
-      padding: 9px 20px;
-      font-family: var(--font-hand);
-      font-size: 1.05rem;
+      background: linear-gradient(135deg, var(--cyan), var(--indigo));
+      color: #05070E;
+      border-radius: 10px;
+      padding: 8px 16px;
+      font-size: 0.84rem;
       font-weight: 700;
-      position: relative;
-      top: -14px;
-      box-shadow: 0 6px 14px rgba(0, 0, 0, 0.25);
     }
 
     /* Partner Picker WhatsApp Modal */
@@ -1213,124 +1346,145 @@
       position: fixed;
       inset: 0;
       z-index: 100;
-      background: rgba(24, 26, 30, 0.55);
-      backdrop-filter: blur(4px);
-      display: none;
-      place-items: center;
+      background: rgba(3, 5, 10, 0.74);
+      backdrop-filter: blur(8px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
       padding: 20px;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.22s ease, visibility 0.22s ease;
     }
 
     .wa-modal-backdrop.open {
-      display: grid;
+      opacity: 1;
+      visibility: visible;
     }
 
     .wa-modal {
       width: 100%;
-      max-width: 410px;
-      background: var(--cream);
-      border: var(--border-ink);
-      border-radius: 26px;
-      padding: 26px 22px;
-      box-shadow: 6px 6px 0 var(--ink);
+      max-width: 400px;
+      background: #0D1322;
+      border: 1px solid rgba(56, 189, 248, 0.25);
+      border-radius: var(--radius-xl);
+      padding: 28px 24px;
+      box-shadow: 0 28px 60px rgba(0, 0, 0, 0.75);
       position: relative;
+      transform: scale(0.95);
+      transition: transform 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .wa-modal-backdrop.open .wa-modal {
+      transform: scale(1);
     }
 
     .wa-modal-close {
       position: absolute;
-      top: 14px;
-      right: 14px;
+      top: 16px;
+      right: 16px;
       width: 32px;
       height: 32px;
       border-radius: 50%;
-      border: 1.5px solid var(--ink);
-      background: var(--white);
-      font-family: var(--font-sketch);
+      border: var(--border);
+      background: rgba(255, 255, 255, 0.05);
       font-size: 1.1rem;
+      color: var(--text-secondary);
       cursor: pointer;
     }
 
     .wa-modal h3 {
-      font-size: 1.45rem;
+      font-size: 1.25rem;
       margin-bottom: 6px;
     }
 
     .wa-modal p {
-      font-size: 0.94rem;
-      color: var(--ink-soft);
-      font-weight: 600;
+      font-size: 0.88rem;
+      color: var(--text-secondary);
       margin-bottom: 18px;
     }
 
     .partner-list {
       display: grid;
-      gap: 12px;
+      gap: 10px;
     }
 
     .partner-card-btn {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      background: var(--white);
-      border: var(--border-ink);
-      border-radius: 16px;
+      background: rgba(255, 255, 255, 0.03);
+      border: var(--border);
+      border-radius: 14px;
       padding: 14px 16px;
-      box-shadow: 3px 3px 0 var(--ink);
-      transition: transform 0.14s ease, background 0.16s ease;
+      transition: all 0.16s ease;
     }
 
     .partner-card-btn:hover {
-      background: var(--sky-soft);
-      transform: translate(-1px, -2px);
+      background: rgba(56, 189, 248, 0.1);
+      border-color: rgba(56, 189, 248, 0.35);
     }
 
     .partner-info strong {
       display: block;
-      font-family: var(--font-sketch);
-      font-size: 1.15rem;
+      font-family: var(--font-display);
+      font-size: 1rem;
+      color: var(--text);
     }
 
     .partner-info span {
-      font-family: var(--font-hand);
-      font-size: 0.98rem;
-      color: var(--ink-soft);
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+      color: var(--text-secondary);
     }
 
     .partner-go {
-      background: var(--slate);
-      color: var(--white);
-      border: 1.5px solid var(--ink);
-      border-radius: 999px;
-      padding: 5px 13px;
-      font-family: var(--font-hand);
-      font-size: 0.95rem;
+      background: linear-gradient(135deg, var(--cyan), var(--indigo));
+      color: #05070E;
+      border-radius: 9px;
+      padding: 6px 13px;
+      font-size: 0.82rem;
       font-weight: 700;
     }
 
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+      .reveal { opacity: 1; transform: none; }
+    }
+
     @media (min-width: 640px) {
-      .grid-4 { grid-template-columns: repeat(2, 1fr); }
+      .bento-grid { grid-template-columns: repeat(2, 1fr); }
+      .roi-sliders { grid-template-columns: 1fr 1fr; }
     }
 
     @media (min-width: 768px) {
       .nav-links { display: flex; }
+      .steps-bar { grid-template-columns: repeat(3, 1fr); }
       .grid-3 { grid-template-columns: repeat(3, 1fr); }
-      .grid-2 { grid-template-columns: repeat(2, 1fr); }
       .style-lab {
         grid-template-columns: 0.95fr 1.05fr;
         padding: 36px;
       }
-      .timer-shell,
+      .roi-bar {
+        grid-template-columns: 1.4fr 0.6fr;
+        padding: 26px 32px;
+      }
       .demo-builder {
-        grid-template-columns: 1.05fr 0.95fr;
+        grid-template-columns: 1fr 1fr;
         padding: 40px;
       }
       .mobile-dock { display: none; }
-      footer { padding-bottom: 36px; }
+      footer { padding-bottom: 32px; }
     }
 
     @media (min-width: 960px) {
-      .hero { padding: 64px 0 78px; }
+      .hero { padding: 68px 0 84px; }
       .hero-grid { grid-template-columns: 1.12fr 0.88fr; }
-      .grid-4 { grid-template-columns: repeat(4, 1fr); }
+      .bento-grid { grid-template-columns: repeat(3, 1fr); }
     }
   </style>
 </head>
@@ -1340,126 +1494,111 @@
   <header class="site-header">
     <div class="container nav-inner">
       <a href="#" class="brand">
-        <svg width="34" height="34" viewBox="0 0 40 40" fill="none">
-          <rect x="4" y="10" width="32" height="25" rx="12" fill="#DCEAF5" stroke="#181A1E" stroke-width="2.2"/>
-          <path d="M12 10C12 5 18 4 20 8C22 4 28 5 28 10" stroke="#5C7C99" stroke-width="2.4" stroke-linecap="round"/>
-          <circle cx="15" cy="21" r="2.2" fill="#181A1E"/>
-          <circle cx="25" cy="21" r="2.2" fill="#181A1E"/>
-          <path d="M16.5 26C18.5 28.2 21.5 28.2 23.5 26" stroke="#181A1E" stroke-width="2.2" stroke-linecap="round"/>
-        </svg>
+        <span class="brand-mark">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 19V5l8 7 8-7v14"/>
+          </svg>
+        </span>
         Meridian
       </a>
 
       <nav class="nav-links">
-        <a href="#why">Why Web</a>
-        <a href="#examples">Examples</a>
-        <a href="#features">Included</a>
+        <a href="#studio-lab">Design Lab</a>
+        <a href="#included">Capabilities</a>
         <a href="#packages">Pricing</a>
         <a href="#demo-request">Free Demo</a>
       </nav>
 
-      <button type="button" data-wa="I'd like a free 48-hour website demo for my business." class="btn btn-slate btn-sm wa-trigger">
+      <button type="button" data-wa="I'd like a free 48-hour website demo for my business." class="btn btn-white btn-sm wa-trigger">
         Let's Talk
       </button>
     </div>
-    <svg class="header-wave" viewBox="0 0 1200 18" preserveAspectRatio="none">
-      <path d="M0,9 Q30,2 60,9 T120,9 T180,9 T240,9 T300,9 T360,9 T420,9 T480,9 T540,9 T600,9 T660,9 T720,9 T780,9 T840,9 T900,9 T960,9 T1020,9 T1080,9 T1140,9 T1200,9" fill="none" stroke="#181A1E" stroke-width="2"/>
-    </svg>
   </header>
 
   <!-- Hero -->
   <section class="hero">
     <div class="container hero-grid">
       <div>
-        <div class="doodle-pill">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#181A1E" stroke-width="2.2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-          Web Design Studio • Ahmedabad
+        <div class="hud-pill">
+          <span class="pulse-dot"></span>
+          AHMEDABAD // NEXT-GEN WEB STUDIO
         </div>
 
         <h1>
-          Custom Websites That Bring <span class="highlight-word">Real Customers.</span>
+          Websites Engineered to Convert <span class="cursive-accent">Real Customers.</span>
         </h1>
 
         <p class="hero-sub">
-          Whether you run a <strong>shop, salon, clinic, cafe, coaching class, gym, or turf</strong>—we design clean, mobile-first <strong>business websites</strong> with 2-tap WhatsApp ordering & booking, so visitors turn into paying customers fast.
+          Whether you run a <strong>shop, salon, clinic, cafe, coaching class, gym, or turf</strong>—we architect ultra-fast, mobile-first websites with 2-tap WhatsApp booking & ordering.
         </p>
 
         <div class="hero-actions">
-          <a href="#demo-request" class="btn btn-slate">
-            Get Free 48-Hr Web Demo →
+          <a href="#demo-request" class="btn btn-glow">
+            Get Free 48-Hr Demo →
           </a>
-          <a href="#packages" class="btn btn-cream">
+          <a href="#packages" class="btn btn-glass">
             Packages ₹3,000 – ₹6,000
           </a>
         </div>
 
-        <div class="hero-notes">
+        <div class="hero-telemetry">
           <span>
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5C7C99" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-            Mobile & desktop ready
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            MOBILE & DESKTOP
           </span>
           <span>
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5C7C99" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-            Zero monthly fees
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            ₹0 MONTHLY FEES
           </span>
           <span>
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5C7C99" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-            Live in 3–4 days
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            LIVE IN 3–4 DAYS
           </span>
         </div>
       </div>
 
-      <!-- Interactive Phone Website Demo -->
+      <!-- Futuristic Spatial Phone Device Mockup -->
       <div class="phone-wrap">
+        <div class="phone-aura"></div>
         <div class="phone-frame">
-          <div class="phone-screen">
-            <div class="app-top">
-              <div class="app-notch"></div>
-              <div class="app-brand">Meridian Web Demo</div>
-            </div>
+          <div class="phone-bezel">
+            <div class="phone-screen">
+              <div class="app-top">
+                <div class="app-notch"></div>
+                <div class="app-topbar-row">
+                  <span class="app-brand">Meridian OS Demo</span>
+                  <span class="app-badge">LIVE</span>
+                </div>
+              </div>
 
-            <svg class="app-wave" viewBox="0 0 360 16" preserveAspectRatio="none">
-              <path d="M0,8 Q18,2 36,8 T72,8 T108,8 T144,8 T180,8 T216,8 T252,8 T288,8 T324,8 T360,8" fill="none" stroke="#5C7C99" stroke-width="2"/>
-            </svg>
-
-            <div class="app-body">
-              <div class="app-greeting-row">
+              <div class="app-body">
                 <div class="app-greeting">
                   <small id="demoArea">CG Road, Ahmedabad</small>
                   <strong id="demoTitle">Local Store & Boutique</strong>
                 </div>
-                <div class="progress-circle" title="Mobile Web">Web</div>
-              </div>
 
-              <div class="niche-pills" id="nichePills">
-                <button class="niche-btn active" data-niche="shop">Shop</button>
-                <button class="niche-btn" data-niche="salon">Salon</button>
-                <button class="niche-btn" data-niche="cafe">Cafe</button>
-                <button class="niche-btn" data-niche="turf">Turf</button>
-              </div>
-
-              <div class="loop-panel">
-                <div class="lp-head">
-                  <span class="lp-title">Tap an option:</span>
-                  <span class="lp-price" id="demoPrice">₹499+</span>
+                <div class="niche-pills" id="nichePills">
+                  <button type="button" class="niche-btn active" data-niche="shop">Shop</button>
+                  <button type="button" class="niche-btn" data-niche="salon">Salon</button>
+                  <button type="button" class="niche-btn" data-niche="cafe">Cafe</button>
+                  <button type="button" class="niche-btn" data-niche="turf">Turf</button>
                 </div>
 
-                <div class="slot-list" id="slotList"></div>
+                <div class="loop-panel">
+                  <div class="lp-head">
+                    <span class="lp-title">SELECT OPTION</span>
+                    <span class="lp-price" id="demoPrice">₹499+</span>
+                  </div>
+
+                  <div class="slot-list" id="slotList"></div>
+                </div>
+
+                <div class="wa-slip" id="waSlip"></div>
+
+                <button type="button" class="phone-cta" id="demoConfirmBtn">
+                  Simulate 2-Tap WhatsApp →
+                </button>
               </div>
-
-              <div class="wa-slip" id="waSlip"></div>
-            </div>
-
-            <div class="phone-dock">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><polyline points="9 12 11 14 15 10"/></svg>
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="3"/><line x1="8" y1="10" x2="16" y2="10"/></svg>
-
-              <button class="dock-plus" id="demoConfirmBtn" title="Test Website Inquiry">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-              </button>
-
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 14"/></svg>
             </div>
           </div>
         </div>
@@ -1467,7 +1606,7 @@
     </div>
   </section>
 
-  <!-- Local Ahmedabad Marquee Strip -->
+  <!-- Ahmedabad Area Ticker -->
   <div class="marquee-strip">
     <div class="marquee-track">
       <div class="marquee-group">
@@ -1493,435 +1632,199 @@
     </div>
   </div>
 
-  <!-- Why a Real Website Matters -->
-  <section id="why">
+  <!-- 3-Step Workflow + Interactive Style Lab -->
+  <section id="studio-lab">
     <div class="container">
-      <div class="sec-head">
-        <span class="sec-tag">Why Your Business Needs a Website</span>
-        <h2>Instagram Alone Leaks Customers. A Website Closes Them.</h2>
-        <p>When someone searches your business on Google or taps your Instagram bio, give them an instant, trustworthy storefront—not confusion.</p>
+      <div class="sec-head reveal">
+        <span class="sec-tag">Workflow & Interface Lab</span>
+        <h2>From Concept to Live Site in <span class="text-gradient">3–4 Days</span></h2>
+        <p>Zero templates. Preview a custom-engineered homepage tailored to your business before paying anything.</p>
       </div>
 
-      <div class="grid-2">
-        <div class="paper-card cream">
-          <span class="step-badge" style="background:var(--white); color:var(--ink);">Without a Website</span>
-          <h3>Messy Chats & Lost Inquiries</h3>
-          <ul class="cmp-list">
-            <li><span>✕</span><div><strong>Customers keep asking "Price?"</strong> in DMs and leave when you're busy.</div></li>
-            <li><span>✕</span><div><strong>Slow PDF menus or scattered photos</strong> that don't load properly on phones.</div></li>
-            <li><span>✕</span><div><strong>Hard to share cleanly</strong> when someone asks for your business details on WhatsApp.</div></li>
-            <li><span>✕</span><div><strong>Customers pick competitors</strong> who show clear services & pricing online.</div></li>
-          </ul>
+      <div class="steps-bar reveal">
+        <div class="step-pill">
+          <div class="step-num">01</div>
+          <div>
+            <h3>Send Your Brief</h3>
+            <p>Share your business name, pricing, photos & WhatsApp number on chat.</p>
+          </div>
         </div>
-
-        <div class="paper-card sky">
-          <span class="step-badge">With a Meridian Website</span>
-          <h3>24/7 Digital Storefront</h3>
-          <ul class="cmp-list">
-            <li><span>✓</span><div><strong>All prices, services & photos</strong> organized neatly in one fast mobile link.</div></li>
-            <li><span>✓</span><div><strong>Ready-to-buy WhatsApp messages</strong> with the exact item or slot already typed.</div></li>
-            <li><span>✓</span><div><strong>Professional first impression</strong> that builds instant trust in Ahmedabad.</div></li>
-            <li><span>✓</span><div><strong>Easy to share everywhere</strong>—Instagram bio, Google Maps & WhatsApp status.</div></li>
-          </ul>
+        <div class="step-pill">
+          <div class="step-num">02</div>
+          <div>
+            <h3>48-Hr Live Preview</h3>
+            <p>We craft a bespoke, mobile-first site and send you an interactive link.</p>
+          </div>
         </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 3-Step Process -->
-  <section id="flow" style="padding-top: 24px;">
-    <div class="container">
-      <div class="sec-head">
-        <span class="sec-tag">Simple 3-Step Process</span>
-        <h2>From Idea to Live Website in 3–4 Days.</h2>
-      </div>
-
-      <div class="grid-3">
-        <div class="paper-card">
-          <span class="step-badge">Step 01</span>
-          <h3>Send Your Details</h3>
-          <p>Share your business name, prices/services, photos, and WhatsApp number on chat. Zero technical work for you.</p>
-        </div>
-
-        <div class="paper-card sky">
-          <span class="step-badge">Step 02</span>
-          <h3>We Design & Build</h3>
-          <p>We craft a fast, custom-styled website for your brand and send you a live preview link within 48 hours.</p>
-        </div>
-
-        <div class="paper-card">
-          <span class="step-badge">Step 03</span>
-          <h3>Go Live & Get Leads</h3>
-          <p>Add the link to your Instagram bio, Google Business profile, and WhatsApp—and start receiving clean inquiries.</p>
+        <div class="step-pill">
+          <div class="step-num">03</div>
+          <div>
+            <h3>Deploy & Convert</h3>
+            <p>Connect to Instagram, Google Maps & WhatsApp to capture leads 24/7.</p>
+          </div>
         </div>
       </div>
-    </div>
-  </section>
 
-  <!-- Interactive Live Style Switcher + 3 Website Examples -->
-  <section id="examples">
-    <div class="container">
-      <div class="sec-head">
-        <span class="sec-tag">Custom Design Lab</span>
-        <h2>Pick Any Style. We Custom-Build It for You.</h2>
-        <p>Test our live style switcher below to see how we match your website's look to your brand personality.</p>
-      </div>
-
-      <!-- Interactive Live Theme Previewer -->
-      <div class="style-lab">
+      <!-- Interactive Live Style Switcher -->
+      <div class="style-lab reveal">
         <div>
-          <span class="step-badge">Try Live Themes</span>
-          <h3 style="font-size:1.55rem; margin-bottom:8px;">Your Brand, Your Vibe</h3>
-          <p style="color:var(--ink-soft); font-weight:600; font-size:0.95rem;">
-            Tap any style below to watch the sample website change colors and mood immediately:
+          <span class="sec-tag" style="margin-bottom:10px;">Live Theme Engine</span>
+          <h3 style="font-size:1.55rem; margin-bottom:8px;">Adapted to Your Brand Identity</h3>
+          <p style="color:var(--text-secondary); font-size:0.93rem;">
+            Switch visual modes below to see how we tailor aesthetics, contrast, and layout to match your industry:
           </p>
 
           <div class="vibe-buttons" id="vibeButtons">
-            <button type="button" class="vibe-btn active" data-vibe="cozy">
-              <span class="vibe-swatch" style="background:#FAF6EA;"></span>
-              Cozy Studio
+            <button type="button" class="vibe-btn active" data-vibe="cyber">
+              <span class="vibe-swatch" style="background:#0B101D;"></span>
+              Obsidian Cyber
             </button>
-            <button type="button" class="vibe-btn" data-vibe="midnight">
-              <span class="vibe-swatch" style="background:#141824;"></span>
-              Midnight Pro
+            <button type="button" class="vibe-btn" data-vibe="frost">
+              <span class="vibe-swatch" style="background:#F8FAFC;"></span>
+              Frost Minimal
             </button>
-            <button type="button" class="vibe-btn" data-vibe="cafe">
-              <span class="vibe-swatch" style="background:#F3E0C8;"></span>
-              Warm Roast
+            <button type="button" class="vibe-btn" data-vibe="copper">
+              <span class="vibe-swatch" style="background:#2A1C16;"></span>
+              Warm Copper
             </button>
-            <button type="button" class="vibe-btn" data-vibe="fresh">
-              <span class="vibe-swatch" style="background:#DCFCE7;"></span>
-              Clean Mint
+            <button type="button" class="vibe-btn" data-vibe="bio">
+              <span class="vibe-swatch" style="background:#064E3B;"></span>
+              Bio Emerald
             </button>
           </div>
         </div>
 
-        <div class="live-preview-browser" id="livePreviewBox">
+        <div class="live-preview-browser">
           <div class="browser-bar">
             <div class="browser-dots"><span></span><span></span><span></span></div>
-            <div class="browser-url" id="liveUrl">meridian.site/your-brand</div>
+            <div class="browser-url" id="liveUrl">meridian.site/obsidian-cyber</div>
           </div>
           <div class="lpb-body" id="liveBody">
-            <span class="lpb-badge" id="liveBadge">Ahmedabad Local Brand</span>
-            <h4 class="lpb-title" id="liveTitle">Your Business Name Here</h4>
-            <p class="lpb-desc" id="liveDesc">Clean services, transparent prices & instant WhatsApp booking—designed specifically around your brand.</p>
+            <span class="lpb-badge" id="liveBadge">OBSIDIAN CYBER STYLE</span>
+            <h4 class="lpb-title" id="liveTitle">High-Tech Performance Brand</h4>
+            <p class="lpb-desc" id="liveDesc">Ideal for turfs, gaming arenas, fitness clubs, and tech-forward retail wanting an unmistakable edge.</p>
             <div class="lpb-items">
-              <div class="lpb-card" id="liveItem1">Popular Package • ₹599</div>
-              <div class="lpb-card" id="liveItem2">Open Today • 10 AM–9 PM</div>
+              <div class="lpb-card" id="liveItem1">Night Slot • ₹899/hr</div>
+              <div class="lpb-card" id="liveItem2">Floodlit Turf • Free Parking</div>
             </div>
             <span class="lpb-btn" id="liveBtn">Book on WhatsApp →</span>
           </div>
         </div>
       </div>
-
-      <!-- 3 Layout Examples -->
-      <div class="grid-3">
-        <div class="web-card">
-          <div class="browser-bar">
-            <div class="browser-dots"><span></span><span></span><span></span></div>
-            <div class="browser-url">meridian.site/your-store</div>
-          </div>
-          <div class="web-canvas wc-shop">
-            <div class="mini-hero-box">
-              <small>Catalog & Store Website</small>
-              <h4>Showcase Products, Prices & Location</h4>
-            </div>
-            <div style="display:grid; gap:8px;">
-              <div class="mini-item-row">
-                <span>Bestseller Pack</span>
-                <span class="mini-cta-pill">Order →</span>
-              </div>
-              <div class="mini-item-row">
-                <span>Store Timings & Map</span>
-                <span>Open Today</span>
-              </div>
-            </div>
-          </div>
-          <div class="web-notes">
-            <div><strong>Best for:</strong> Shops, boutiques, electronics, gifts & local brands.</div>
-            <div><strong>Includes:</strong> Product cards, pricing, map pin & 1-tap WhatsApp order.</div>
-          </div>
-        </div>
-
-        <div class="web-card">
-          <div class="browser-bar">
-            <div class="browser-dots"><span></span><span></span><span></span></div>
-            <div class="browser-url">meridian.site/cafe-menu</div>
-          </div>
-          <div class="web-canvas wc-cafe">
-            <div class="mini-hero-box">
-              <small>Menu & Table Website</small>
-              <h4>Replace Slow PDFs With a Mobile Menu</h4>
-            </div>
-            <div style="display:grid; gap:8px;">
-              <div class="mini-item-row">
-                <span>Combo Menu & Specials</span>
-                <span class="mini-cta-pill">Reserve →</span>
-              </div>
-              <div class="mini-item-row">
-                <span>Table / Party Booking</span>
-                <span>2-Tap WA</span>
-              </div>
-            </div>
-          </div>
-          <div class="web-notes">
-            <div><strong>Best for:</strong> Cafes, bakeries, cloud kitchens & restaurants.</div>
-            <div><strong>Includes:</strong> Interactive menu, combo highlights & table inquiry flow.</div>
-          </div>
-        </div>
-
-        <div class="web-card">
-          <div class="browser-bar">
-            <div class="browser-dots"><span></span><span></span><span></span></div>
-            <div class="browser-url">meridian.site/book-slot</div>
-          </div>
-          <div class="web-canvas wc-booking">
-            <div class="mini-hero-box">
-              <small>Booking & Service Website</small>
-              <h4>Let Clients Pick Slots in 2 Taps</h4>
-            </div>
-            <div style="display:grid; gap:8px;">
-              <div class="mini-item-row">
-                <span>Service / Slot Picker</span>
-                <span class="mini-cta-pill">Book →</span>
-              </div>
-              <div class="mini-item-row">
-                <span>Instant Confirmation</span>
-                <span>No App</span>
-              </div>
-            </div>
-          </div>
-          <div class="web-notes">
-            <div><strong>Best for:</strong> Salons, clinics, coaching, gyms & box cricket turfs.</div>
-            <div><strong>Includes:</strong> Service list, timings, slot selector & WhatsApp ping.</div>
-          </div>
-        </div>
-      </div>
     </div>
   </section>
 
-  <!-- 8 Things Included in Every Website -->
-  <section id="features">
+  <!-- Bento Grid: Capabilities & Industries -->
+  <section id="included" style="padding-top: 24px;">
     <div class="container">
-      <div class="sec-head">
-        <span class="sec-tag">Everything Included</span>
-        <h2>8 Things Built Into Every Meridian Website</h2>
-        <p>No extra charges for basic essentials—every site comes packed with what local customers actually need.</p>
+      <div class="sec-head reveal">
+        <span class="sec-tag">Core Architecture</span>
+        <h2>Built for Speed, Trust & Conversion</h2>
+        <p>Instagram DMs and clunky PDFs leak impatient buyers. Every Meridian build ships with high-converting essentials.</p>
       </div>
 
-      <div class="grid-4">
-        <div class="feat-box">
-          <div class="feat-icon">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+      <div class="bento-grid reveal">
+        <div class="bento-card">
+          <div class="bento-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
           </div>
-          <h4>Mobile-First Speed</h4>
-          <p>Opens in under 1 second on Indian 4G/5G networks with zero lag.</p>
+          <h3>2-Tap WhatsApp Flow</h3>
+          <p>Visitors pick a product, menu combo, or time slot and trigger a pre-filled WhatsApp message straight to you.</p>
         </div>
 
-        <div class="feat-box">
-          <div class="feat-icon">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        <div class="bento-card">
+          <div class="bento-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
           </div>
-          <h4>2-Tap WhatsApp</h4>
-          <p>Customers send pre-filled orders or bookings right to your phone.</p>
+          <h3>Sub-Second Load Time</h3>
+          <p>Zero bloat code engineered to render instantly on Indian 4G/5G phones and scale crisply on widescreen desktops.</p>
         </div>
 
-        <div class="feat-box">
-          <div class="feat-icon">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        <div class="bento-card">
+          <div class="bento-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
           </div>
-          <h4>Google Maps Pin</h4>
-          <p>1-tap directions so walk-in customers find your store easily.</p>
+          <h3>Google Maps & Local SEO</h3>
+          <p>Ahmedabad-focused metadata, rich WhatsApp preview cards, and 1-tap navigation for effortless walk-ins.</p>
         </div>
 
-        <div class="feat-box">
-          <div class="feat-icon">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+        <div class="bento-card">
+          <div class="bento-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="7" y1="10" x2="17" y2="10"/><line x1="7" y1="14" x2="13" y2="14"/></svg>
           </div>
-          <h4>Clean Link Preview</h4>
-          <p>Shows a neat title & description card whenever shared on WhatsApp.</p>
+          <h3>Smart Menus & Catalogs</h3>
+          <p>Replace blurry gallery uploads with structured pricing cards, combo offers, and clear operating hours.</p>
         </div>
 
-        <div class="feat-box">
-          <div class="feat-icon">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        <div class="bento-card">
+          <div class="bento-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
           </div>
-          <h4>Timings & Offers</h4>
-          <p>Highlight opening hours, combo deals, and seasonal discounts clearly.</p>
+          <h3>Interactive Slot Pickers</h3>
+          <p>Let salon clients, patients, students, or turf squads lock in preferred time slots without manual phone tag.</p>
         </div>
 
-        <div class="feat-box">
-          <div class="feat-icon">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+        <div class="bento-card">
+          <div class="bento-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
           </div>
-          <h4>Desktop + Tablet</h4>
-          <p>Responsive layout that looks sharp on every screen size automatically.</p>
+          <h3>Zero Monthly Fees</h3>
+          <p>Pay a single transparent setup fee. No surprise hosting invoices or locked-in monthly subscriptions.</p>
         </div>
+      </div>
 
-        <div class="feat-box">
-          <div class="feat-icon">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-          </div>
-          <h4>Local SEO Ready</h4>
-          <p>Clean titles & Ahmedabad area keywords so Google indexes your page.</p>
-        </div>
-
-        <div class="feat-box">
-          <div class="feat-icon">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-          </div>
-          <h4>Zero Monthly Fees</h4>
-          <p>Pay once for the design—no recurring server or software traps.</p>
-        </div>
+      <div class="niche-pills-row reveal">
+        <span class="niche-chip">Retail Shops & Boutiques</span>
+        <span class="niche-chip">Salons & Grooming</span>
+        <span class="niche-chip">Cafes & Bakeries</span>
+        <span class="niche-chip">Clinics & Consultants</span>
+        <span class="niche-chip">Coaching Academies</span>
+        <span class="niche-chip">Turfs & Fitness Gyms</span>
       </div>
     </div>
   </section>
 
-  <!-- 6 Business Categories -->
-  <section id="businesses">
-    <div class="container">
-      <div class="sec-head">
-        <span class="sec-tag">Made for Every Business</span>
-        <h2>Built Around What Your Customers Actually Ask For</h2>
-      </div>
-
-      <div class="grid-2">
-        <div class="niche-card">
-          <div class="niche-top">
-            <h3>Retail Shops, Boutiques & Stores</h3>
-            <span class="niche-tag">Catalog Site</span>
-          </div>
-          <p>Show your products, pricing, store timings, and Google Maps pin—with 1-tap WhatsApp order or store visit inquiries.</p>
-        </div>
-
-        <div class="niche-card">
-          <div class="niche-top">
-            <h3>Salons, Spas & Grooming</h3>
-            <span class="niche-tag">Appointment Site</span>
-          </div>
-          <p>Display clear service menus, combo rates, and chair booking so clients lock in an appointment without phone tag.</p>
-        </div>
-
-        <div class="niche-card">
-          <div class="niche-top">
-            <h3>Cafes, Bakeries & Restaurants</h3>
-            <span class="niche-tag">Menu & Tables</span>
-          </div>
-          <p>Replace slow PDF menus with a crisp mobile website featuring your combos, birthday table bookings, and takeaway orders.</p>
-        </div>
-
-        <div class="niche-card">
-          <div class="niche-top">
-            <h3>Clinics, Dentists & Consultants</h3>
-            <span class="niche-tag">Visit Booking</span>
-          </div>
-          <p>Build patient trust with doctor timings, clinic address, treatment highlights, and instant appointment requests.</p>
-        </div>
-
-        <div class="niche-card">
-          <div class="niche-top">
-            <h3>Coaching Classes & Academies</h3>
-            <span class="niche-tag">Demo Class Leads</span>
-          </div>
-          <p>Present your batches, syllabus highlights, and let students or parents book a free demo session in 2 taps.</p>
-        </div>
-
-        <div class="niche-card">
-          <div class="niche-top">
-            <h3>Turfs, Gyms & Service Brands</h3>
-            <span class="niche-tag">Slot & Quote Site</span>
-          </div>
-          <p>Fill off-peak hours and bring in new members with an interactive slot, trial-pass, or service-quote website.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ROI Calculator -->
-  <section>
-    <div class="container">
-      <div class="timer-shell">
-        <div>
-          <span class="sec-tag">Simple Math</span>
-          <h2 style="font-size: clamp(1.7rem, 3vw, 2.3rem); margin-bottom: 8px;">
-            See What Just 1 Extra Daily Customer Adds Up To
-          </h2>
-          <p style="color: var(--ink-soft); font-weight: 600;">
-            Slide your average customer spend to see how quickly a ₹3,000 website pays for itself.
-          </p>
-
-          <div class="range-group">
-            <div class="range-label">
-              <span>Average Customer Spend</span>
-              <strong id="ticketVal">₹500</strong>
-            </div>
-            <input type="range" id="ticketSlider" min="100" max="3000" step="50" value="500" />
-          </div>
-
-          <div class="range-group">
-            <div class="range-label">
-              <span>Extra Customers Per Day</span>
-              <strong id="bookingsVal">1 / day</strong>
-            </div>
-            <input type="range" id="bookingsSlider" min="1" max="10" step="1" value="1" />
-          </div>
-        </div>
-
-        <div class="timer-box">
-          <span class="hand" style="font-size:1.05rem; color:var(--slate-dark);">Estimated Monthly Lift</span>
-          <div class="timer-num" id="roiOutput">₹15,000</div>
-          <p style="font-size:0.9rem; color:var(--ink-soft); font-weight:600; margin-bottom:18px;">
-            Even 1 extra daily order or booking brings back 5x your ₹3,000 website setup in a month.
-          </p>
-          <a href="#demo-request" class="btn btn-slate btn-sm">
-            Build My Free Demo →
-          </a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Packages (₹3,000 to ₹6,000) -->
+  <!-- Pricing + Compact ROI Estimator -->
   <section id="packages">
     <div class="container">
-      <div class="sec-head">
-        <span class="sec-tag">Transparent Web Pricing</span>
-        <h2>Websites From ₹3,000 to ₹6,000.</h2>
-        <p>Built for local Ahmedabad business owners—no agency bloat, and you see a free homepage preview before paying.</p>
+      <div class="sec-head reveal">
+        <span class="sec-tag">Transparent Pricing</span>
+        <h2>Packages From ₹3,000 to ₹6,000</h2>
+        <p>Built for local Ahmedabad businesses—zero agency overhead, and you review your custom preview before paying.</p>
       </div>
 
-      <div class="grid-3">
+      <div class="grid-3 reveal">
         <div class="price-card">
           <div>
             <h3>Starter Website</h3>
-            <p style="color:var(--ink-soft); font-weight:600; font-size:0.92rem;">Fast 1-page mobile website for your business.</p>
-            <div class="price-num">₹3,000 <small>one-time</small></div>
+            <p style="color:var(--text-secondary); font-size:0.9rem;">High-speed 1-page mobile storefront.</p>
+            <div class="price-num">₹3,000 <small>/ one-time</small></div>
             <ul class="clean-list">
-              <li>✓ Custom 1-Page Mobile Website</li>
-              <li>✓ 2-Tap WhatsApp Order / Booking Flow</li>
-              <li>✓ Google Maps & Timings Setup</li>
-              <li>✓ Live in 3–4 Days</li>
+              <li><svg class="check-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Custom 1-Page Mobile Website</li>
+              <li><svg class="check-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> 2-Tap WhatsApp Order / Booking</li>
+              <li><svg class="check-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Google Maps & Timings Setup</li>
+              <li><svg class="check-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Live in 3–4 Days</li>
             </ul>
           </div>
-          <button type="button" data-wa="I'm interested in the Starter Website pack (₹3,000)." class="btn btn-cream wa-trigger">
+          <button type="button" data-wa="I'm interested in the Starter Website pack (₹3,000)." class="btn btn-glass wa-trigger">
             Get ₹3,000 Website
           </button>
         </div>
 
         <div class="price-card featured">
-          <span class="pop-sticker">Best Value</span>
+          <span class="pop-badge">BEST VALUE</span>
           <div>
-            <h3>Pro Business Website</h3>
-            <p style="color:var(--ink-soft); font-weight:600; font-size:0.92rem;">Full multi-section custom site + interactive tools.</p>
-            <div class="price-num">₹6,000 <small>complete site</small></div>
+            <h3>Pro Business Site</h3>
+            <p style="color:var(--text-secondary); font-size:0.9rem;">Multi-section custom site + interactive tools.</p>
+            <div class="price-num">₹6,000 <small>/ complete</small></div>
             <ul class="clean-list">
-              <li>✓ Multi-Section Custom Business Website</li>
-              <li>✓ Interactive Catalog, Menu, or Slot Picker</li>
-              <li>✓ Google Business, SEO & Domain Help</li>
-              <li>✓ 14 Days Free Updates & Support</li>
+              <li><svg class="check-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Multi-Section Custom Website</li>
+              <li><svg class="check-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Interactive Catalog, Menu, or Slots</li>
+              <li><svg class="check-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Local SEO & Custom Domain Help</li>
+              <li><svg class="check-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> 14 Days Free Updates & Support</li>
             </ul>
           </div>
-          <button type="button" data-wa="I want the Pro Business Website pack (₹6,000) for my business." class="btn btn-slate wa-trigger">
+          <button type="button" data-wa="I want the Pro Business Website pack (₹6,000) for my business." class="btn btn-glow wa-trigger">
             Start ₹6,000 Website →
           </button>
         </div>
@@ -1929,50 +1832,82 @@
         <div class="price-card">
           <div>
             <h3>Free 48-Hr Preview</h3>
-            <p style="color:var(--ink-soft); font-weight:600; font-size:0.92rem;">Zero risk. See your website first.</p>
-            <div class="price-num">₹0 <small>before you pay</small></div>
+            <p style="color:var(--text-secondary); font-size:0.9rem;">Zero risk. Inspect your site first.</p>
+            <div class="price-num">₹0 <small>/ preview</small></div>
             <ul class="clean-list">
-              <li>✓ Custom Homepage Preview for Your Brand</li>
-              <li>✓ Tailored Layout & Color Vibe</li>
-              <li>✓ Quick WhatsApp Walkthrough</li>
-              <li>✓ Pay Only If You Like It</li>
+              <li><svg class="check-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Custom Homepage Preview</li>
+              <li><svg class="check-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Tailored Brand Palette & Layout</li>
+              <li><svg class="check-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Quick WhatsApp Walkthrough</li>
+              <li><svg class="check-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Pay Only If You Love It</li>
             </ul>
           </div>
-          <a href="#demo-request" class="btn btn-sky">
+          <a href="#demo-request" class="btn btn-white">
             Request Free Preview
           </a>
+        </div>
+      </div>
+
+      <!-- Compact ROI Estimator -->
+      <div class="roi-bar reveal">
+        <div class="roi-sliders">
+          <div>
+            <div class="range-label">
+              <span>Average Customer Spend</span>
+              <strong id="ticketVal">₹500</strong>
+            </div>
+            <input type="range" id="ticketSlider" min="100" max="3000" step="50" value="500" />
+          </div>
+          <div>
+            <div class="range-label">
+              <span>Extra Customers / Day</span>
+              <strong id="bookingsVal">1 / day</strong>
+            </div>
+            <input type="range" id="bookingsSlider" min="1" max="10" step="1" value="1" />
+          </div>
+        </div>
+
+        <div class="roi-result">
+          <small>Est. Monthly Lift</small>
+          <div class="roi-num" id="roiOutput">₹15,000</div>
+          <span>5x return on a ₹3,000 build</span>
         </div>
       </div>
     </div>
   </section>
 
   <!-- Interactive Free 48-Hr Demo Request Builder -->
-  <section id="demo-request">
+  <section id="demo-request" style="padding-top: 24px;">
     <div class="container">
-      <div class="demo-builder">
+      <div class="demo-builder reveal">
         <div>
-          <span class="sec-tag">Free 48-Hour Website Demo</span>
-          <h2 style="font-size: clamp(1.85rem, 3.4vw, 2.5rem); margin-bottom: 12px;">
-            Tell Us About Your Business. We'll Build a Preview Free.
+          <span class="sec-tag">Free 48-Hour Prototype</span>
+          <h2 style="font-size: clamp(1.75rem, 3.2vw, 2.35rem); margin-bottom: 12px;">
+            Preview Your Website Before Paying a Rupee.
           </h2>
-          <p style="color:var(--ink-soft); font-weight:600; margin-bottom:16px;">
-            Fill these 3 quick details and send straight to Harsh or Dev on WhatsApp. We’ll reply with a custom homepage preview for your business within 48 hours.
+          <p style="color:var(--text-secondary); font-size:0.95rem; margin-bottom:20px;">
+            Enter 3 quick details and send directly to Harsh or Dev on WhatsApp. We’ll deliver a custom live homepage preview within 48 hours.
           </p>
-          <div class="hero-notes">
-            <span>✓ Zero advance payment</span>
-            <span>✓ Zero obligation</span>
+          <div class="hero-telemetry">
+            <span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              ZERO ADVANCE
+            </span>
+            <span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              NO OBLIGATION
+            </span>
           </div>
         </div>
 
         <div class="form-grid">
           <div>
-            <label class="field-label" for="reqName">Your Business Name</label>
-            <input type="text" id="reqName" class="ink-input" placeholder="e.g. Royal Salon / Aroma Cafe" />
+            <label class="field-label" for="reqName">BUSINESS_NAME</label>
+            <input type="text" id="reqName" class="clean-input" placeholder="e.g. Royal Salon / Aroma Cafe" />
           </div>
 
           <div>
-            <label class="field-label" for="reqType">Business Category</label>
-            <select id="reqType" class="ink-input">
+            <label class="field-label" for="reqType">CATEGORY</label>
+            <select id="reqType" class="clean-input">
               <option value="Retail Shop / Boutique">Retail Shop / Boutique</option>
               <option value="Salon / Spa / Grooming">Salon / Spa / Grooming</option>
               <option value="Cafe / Bakery / Restaurant">Cafe / Bakery / Restaurant</option>
@@ -1984,15 +1919,15 @@
           </div>
 
           <div>
-            <label class="field-label" for="reqArea">Area in Ahmedabad</label>
-            <input type="text" id="reqArea" class="ink-input" placeholder="e.g. Prahlad Nagar, CG Road, Bopal" />
+            <label class="field-label" for="reqArea">AREA_AHMEDABAD</label>
+            <input type="text" id="reqArea" class="clean-input" placeholder="e.g. Prahlad Nagar, CG Road, Bopal" />
           </div>
 
           <div class="builder-btns">
-            <button type="button" id="sendToHarsh" class="btn btn-slate btn-sm" style="flex:1;">
+            <button type="button" id="sendToHarsh" class="btn btn-glow btn-sm" style="flex:1;">
               Send to Harsh →
             </button>
-            <button type="button" id="sendToDev" class="btn btn-cream btn-sm" style="flex:1;">
+            <button type="button" id="sendToDev" class="btn btn-glass btn-sm" style="flex:1;">
               Send to Dev →
             </button>
           </div>
@@ -2001,49 +1936,45 @@
     </div>
   </section>
 
-  <!-- Expanded FAQ -->
-  <section>
+  <!-- Compact FAQ -->
+  <section style="padding-top: 24px;">
     <div class="container">
-      <div class="sec-head">
-        <span class="sec-tag">Quick Answers</span>
-        <h2>Frequently Asked Questions</h2>
+      <div class="sec-head reveal" style="margin-bottom: 32px;">
+        <span class="sec-tag">FAQ</span>
+        <h2>Quick Answers</h2>
       </div>
 
-      <div class="faq-wrap">
+      <div class="faq-wrap reveal">
         <div class="faq-item">
-          <button class="faq-q">Can you design a website for my type of business? <span>+</span></button>
+          <button type="button" class="faq-q">Can you design a website for my type of business? <span>+</span></button>
           <div class="faq-a">
-            Yes! Whether you have a retail shop, boutique, clinic, coaching class, salon, cafe, gym, or turf—we design the website around your exact products, services, or slots.
+            <div class="faq-a-inner">
+              <p>Yes—whether you run a retail shop, boutique, clinic, coaching class, salon, cafe, gym, or turf, we architect the site around your exact products, menu, or booking slots.</p>
+            </div>
           </div>
         </div>
         <div class="faq-item">
-          <button class="faq-q">How long does it take to launch my website? <span>+</span></button>
+          <button type="button" class="faq-q">How fast can we launch? <span>+</span></button>
           <div class="faq-a">
-            You get a free custom homepage preview within 48 hours. Once you approve it, your full live website is ready in 3–4 days.
+            <div class="faq-a-inner">
+              <p>You get a free custom homepage preview within 48 hours. Once approved, your full live site launches in 3–4 days.</p>
+            </div>
           </div>
         </div>
         <div class="faq-item">
-          <button class="faq-q">What do I need to send you to get started? <span>+</span></button>
+          <button type="button" class="faq-q">Are there any monthly hosting fees? <span>+</span></button>
           <div class="faq-a">
-            Just your business name, a few photos (phone photos work great!), your price list or services, location, and WhatsApp number. We handle all the design and writing.
+            <div class="faq-a-inner">
+              <p>Zero monthly fees for standard hosting. You only pay the one-time build fee (₹3,000 or ₹6,000). Optional `.com` or `.in` domain setup is supported too.</p>
+            </div>
           </div>
         </div>
         <div class="faq-item">
-          <button class="faq-q">Will it work properly on both mobile and desktop? <span>+</span></button>
+          <button type="button" class="faq-q">Can I update prices or offers later? <span>+</span></button>
           <div class="faq-a">
-            Yes! Every Meridian website is built mobile-first (so it loads fast on 4G/5G phones from Instagram or Google) while looking crisp and balanced on laptops and desktops too.
-          </div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-q">Can I update prices or offers later? <span>+</span></button>
-          <div class="faq-a">
-            Yes! The Pro ₹6,000 pack includes 14 days of free updates, and anytime after that you can message us on WhatsApp for quick changes.
-          </div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-q">Are there any monthly hosting charges? <span>+</span></button>
-          <div class="faq-a">
-            Zero monthly fees for standard hosting! You only pay the one-time website design fee (₹3,000 or ₹6,000). If you want a custom `.com` or `.in` domain, we'll help you connect that too.
+            <div class="faq-a-inner">
+              <p>Yes! The Pro ₹6,000 pack includes 14 days of free edits, and anytime after that you can simply message us on WhatsApp for quick updates.</p>
+            </div>
           </div>
         </div>
       </div>
@@ -2051,16 +1982,16 @@
   </section>
 
   <!-- Final CTA -->
-  <section>
+  <section style="padding-top: 24px;">
     <div class="container">
-      <div class="cta-box">
-        <h2>Ready to Put Your Business Online?</h2>
-        <p>Message either of us on WhatsApp—let's build a clean, fast website that turns visitors into real customers.</p>
+      <div class="cta-box reveal">
+        <h2>Ready to Launch Your <span class="cursive-accent">Digital Flagship?</span></h2>
+        <p>Message either partner directly on WhatsApp—let’s build a sleek, high-converting website for your business.</p>
         <div class="partner-cta-row">
-          <a id="directHarshBtn" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-slate">
+          <a id="directHarshBtn" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-glow">
             WhatsApp Harsh (+91 97732 01544) →
           </a>
-          <a id="directDevBtn" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-cream">
+          <a id="directDevBtn" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-glass">
             WhatsApp Dev (+91 70965 88238) →
           </a>
         </div>
@@ -2070,16 +2001,14 @@
 
   <footer>
     <div class="container">
-      <p><strong>Meridian</strong> • Web Design Studio by Harsh & Dev • Ahmedabad, Gujarat</p>
+      <p><strong>Meridian</strong> • Crafted by <span class="cursive-sig">Harsh & Dev</span> • Ahmedabad, Gujarat</p>
     </div>
   </footer>
 
   <!-- Mobile Bottom Dock -->
   <div class="mobile-dock">
-    <a href="#examples" class="dock-link">Examples</a>
-    <a href="#demo-request" class="dock-center-btn">
-      + Free Demo
-    </a>
+    <a href="#studio-lab" class="dock-link">Design Lab</a>
+    <a href="#demo-request" class="dock-center-btn">Free 48-Hr Demo</a>
     <a href="#packages" class="dock-link">₹3,000+</a>
   </div>
 
@@ -2087,8 +2016,8 @@
   <div class="wa-modal-backdrop" id="waModal" aria-hidden="true">
     <div class="wa-modal" role="dialog" aria-modal="true" aria-labelledby="waModalTitle">
       <button type="button" class="wa-modal-close" id="waModalClose" aria-label="Close">×</button>
-      <h3 id="waModalTitle">Who should we connect you with?</h3>
-      <p>Pick either partner below—your message is already filled in for WhatsApp.</p>
+      <h3 id="waModalTitle">Connect With a Partner</h3>
+      <p>Select who you'd like to message—your WhatsApp prompt is already pre-filled.</p>
 
       <div class="partner-list">
         <a id="modalHarshLink" href="#" target="_blank" rel="noopener noreferrer" class="partner-card-btn">
@@ -2111,9 +2040,7 @@
   </div>
 
   <script>
-    // ==============================================
     // 1. PARTNER WHATSAPP NUMBERS
-    // ==============================================
     const PARTNERS = {
       harsh: { name: "Harsh", phone: "919773201544" },
       dev: { name: "Dev", phone: "917096588238" }
@@ -2146,46 +2073,38 @@
     }
 
     document.querySelectorAll(".wa-trigger").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        openPartnerModal(btn.getAttribute("data-wa"));
-      });
+      btn.addEventListener("click", () => openPartnerModal(btn.getAttribute("data-wa")));
     });
 
     waModalClose.addEventListener("click", closePartnerModal);
-    waModal.addEventListener("click", (e) => {
-      if (e.target === waModal) closePartnerModal();
-    });
-    document.addEventListener("keydown", (e) => {
-      if (e.key === "Escape") closePartnerModal();
-    });
+    waModal.addEventListener("click", (e) => { if (e.target === waModal) closePartnerModal(); });
+    document.addEventListener("keydown", (e) => { if (e.key === "Escape") closePartnerModal(); });
 
-    // ==============================================
-    // 2. INTERACTIVE PHONE DEMO (ALL BUSINESSES)
-    // ==============================================
+    // 2. INTERACTIVE PHONE DEMO
     const nicheData = {
       shop: {
         area: "CG Road, Ahmedabad",
         title: "Local Store & Boutique",
         price: "₹499+",
-        slots: ["Order Combo Pack", "Ask Price / Catalog", "Visit Store Today"]
+        slots: ["Order Combo Pack", "Request Price Catalog", "Visit Store Today"]
       },
       salon: {
         area: "Navrangpura, Ahmedabad",
-        title: "Salon / Clinic Booking",
+        title: "Salon & Grooming Studio",
         price: "₹599 Combo",
         slots: ["11:30 AM • Morning", "3:00 PM • Afternoon", "6:30 PM • Evening"]
       },
       cafe: {
         area: "Prahlad Nagar, Ahmedabad",
-        title: "Cafe & Food Spot",
+        title: "Cafe & Roastery",
         price: "₹399 Combo",
-        slots: ["View Full Menu", "Reserve Table (7 PM)", "Order Takeaway"]
+        slots: ["Browse Full Menu", "Reserve Table (7 PM)", "Order Takeaway"]
       },
       turf: {
         area: "Sindhu Bhavan Rd, Ahmedabad",
-        title: "Box Cricket & Gym",
+        title: "Box Cricket & Fitness",
         price: "₹799/hr",
-        slots: ["6:00 PM - 7:00 PM", "8:00 PM - 9:00 PM", "Book Free Trial"]
+        slots: ["6:00 PM – 7:00 PM", "8:00 PM – 9:00 PM", "Book Free Trial"]
       }
     };
 
@@ -2212,6 +2131,7 @@
       slotList.innerHTML = "";
       data.slots.forEach((slot, idx) => {
         const btn = document.createElement("button");
+        btn.type = "button";
         btn.className = "slot-row" + (idx === 0 ? " selected" : "");
         btn.innerHTML = `<span class="slot-circle">${idx === 0 ? "✓" : ""}</span><span>${slot}</span>`;
         btn.addEventListener("click", () => {
@@ -2238,61 +2158,61 @@
 
     demoConfirmBtn.addEventListener("click", () => {
       const data = nicheData[currentNiche];
+      waSlip.style.display = "none";
+      void waSlip.offsetWidth; // restart crisp entrance animation
       waSlip.style.display = "block";
-      waSlip.innerHTML = `<strong>WhatsApp Ready:</strong> "Hi, I want ${selectedSlot} at ${data.title}."`;
+      waSlip.innerHTML = `<strong>WhatsApp Ready:</strong> "Hi, I'd like ${selectedSlot} at ${data.title}."`;
     });
 
     renderDemo("shop");
 
-    // ==============================================
-    // 3. LIVE STYLE SWITCHER (CUSTOM DESIGN LAB)
-    // ==============================================
+    // 3. LIVE THEME ENGINE SWITCHER (Smooth color transition)
     const vibes = {
-      cozy: {
-        url: "meridian.site/cozy-studio",
-        bg: "#FAF6EA",
-        color: "#181A1E",
-        btnBg: "#5C7C99",
-        btnText: "#FFFFFF",
-        badge: "Cozy Paper & Ink Style",
-        title: "Warm, Friendly Local Brand",
-        desc: "Perfect for boutiques, gift shops, bakeries, and salons that want a welcoming neighborhood vibe.",
-        item1: "Signature Combo • ₹599",
-        item2: "Open Daily • 10 AM – 9 PM"
-      },
-      midnight: {
-        url: "meridian.site/midnight-pro",
-        bg: "#12151F",
-        color: "#F4F6FB",
-        btnBg: "#C8FF00",
-        btnText: "#12151F",
-        badge: "Bold Dark Studio Style",
-        title: "High-Energy Modern Brand",
-        desc: "Ideal for box cricket turfs, gyms, gaming zones, and electronics stores that want a bold look.",
+      cyber: {
+        url: "meridian.site/obsidian-cyber",
+        bg: "#090F1D",
+        color: "#F8FAFC",
+        btnBg: "#38BDF8",
+        btnText: "#05070E",
+        badge: "OBSIDIAN CYBER STYLE",
+        title: "High-Tech Performance Brand",
+        desc: "Ideal for turfs, gaming arenas, fitness clubs, and tech-forward retail wanting an unmistakable edge.",
         item1: "Night Slot • ₹899/hr",
         item2: "Floodlit Turf • Free Parking"
       },
-      cafe: {
-        url: "meridian.site/warm-roast",
-        bg: "#F5E6D3",
-        color: "#2E1C14",
-        btnBg: "#8B5A2B",
+      frost: {
+        url: "meridian.site/frost-minimal",
+        bg: "#F8FAFC",
+        color: "#0F172A",
+        btnBg: "#0F172A",
         btnText: "#FFFFFF",
-        badge: "Artisan Food & Cafe Style",
-        title: "Appetizing Menu Website",
-        desc: "Built for cafes, cloud kitchens, and dessert spots to highlight combos and table reservations.",
-        item1: "Couple Platter • ₹449",
+        badge: "FROST MINIMAL STYLE",
+        title: "Architectural Clean Storefront",
+        desc: "Crisp editorial look for designer boutiques, luxury salons, and modern lifestyle studios.",
+        item1: "Signature Combo • ₹599",
+        item2: "Open Daily • 10 AM – 9 PM"
+      },
+      copper: {
+        url: "meridian.site/warm-copper",
+        bg: "#1F1410",
+        color: "#FDF4EC",
+        btnBg: "#F59E0B",
+        btnText: "#1F1410",
+        badge: "WARM COPPER STYLE",
+        title: "Artisan Lounge & Menu Site",
+        desc: "Crafted for specialty cafes, roasteries, and dining spots to spotlight platters and table bookings.",
+        item1: "Chef's Platter • ₹449",
         item2: "Dine-in & Takeaway"
       },
-      fresh: {
-        url: "meridian.site/clean-clinic",
-        bg: "#ECFDF5",
-        color: "#064E3B",
-        btnBg: "#059669",
-        btnText: "#FFFFFF",
-        badge: "Clean Trust & Care Style",
-        title: "Crisp Clinic & Service Site",
-        desc: "Tailored for doctors, dentists, coaching institutes, and wellness centers needing instant trust.",
+      bio: {
+        url: "meridian.site/bio-emerald",
+        bg: "#052E24",
+        color: "#ECFDF5",
+        btnBg: "#34D399",
+        btnText: "#052E24",
+        badge: "BIO EMERALD STYLE",
+        title: "Trusted Clinic & Academy Site",
+        desc: "Precision-built for healthcare clinics, dental studios, and coaching institutes seeking instant trust.",
         item1: "Book Visit / Demo",
         item2: "Mon–Sat • 9 AM – 8 PM"
       }
@@ -2310,7 +2230,7 @@
     function applyVibe(key) {
       const v = vibes[key];
       liveUrl.textContent = v.url;
-      liveBody.style.background = v.bg;
+      liveBody.style.backgroundColor = v.bg;
       liveBody.style.color = v.color;
       liveBadge.textContent = v.badge;
       liveTitle.textContent = v.title;
@@ -2318,7 +2238,7 @@
       liveDesc.textContent = v.desc;
       liveItem1.textContent = v.item1;
       liveItem2.textContent = v.item2;
-      liveBtn.style.background = v.btnBg;
+      liveBtn.style.backgroundColor = v.btnBg;
       liveBtn.style.color = v.btnText;
     }
 
@@ -2330,11 +2250,9 @@
       });
     });
 
-    applyVibe("cozy");
+    applyVibe("cyber");
 
-    // ==============================================
     // 4. INTERACTIVE DEMO REQUEST BUILDER
-    // ==============================================
     function sendCustomRequest(partnerKey) {
       const p = PARTNERS[partnerKey];
       const bName = document.getElementById("reqName").value.trim() || "[My Business Name]";
@@ -2348,9 +2266,7 @@
     document.getElementById("sendToHarsh").addEventListener("click", () => sendCustomRequest("harsh"));
     document.getElementById("sendToDev").addEventListener("click", () => sendCustomRequest("dev"));
 
-    // ==============================================
     // 5. ROI CALCULATOR
-    // ==============================================
     const ticketSlider = document.getElementById("ticketSlider");
     const bookingsSlider = document.getElementById("bookingsSlider");
     const ticketVal = document.getElementById("ticketVal");
@@ -2370,16 +2286,36 @@
     bookingsSlider.addEventListener("input", updateROI);
     updateROI();
 
-    // ==============================================
-    // 6. FAQ ACCORDION
-    // ==============================================
+    // 6. FAQ ACCORDION (Silky CSS Grid)
     document.querySelectorAll(".faq-q").forEach((btn) => {
       btn.addEventListener("click", () => {
-        const item = btn.parentElement;
-        const isOpen = item.classList.toggle("open");
-        btn.querySelector("span").textContent = isOpen ? "−" : "+";
+        btn.parentElement.classList.toggle("open");
       });
     });
+
+    // 7. SMOOTH BENTO HOVER SPOTLIGHT + SCROLL REVEAL
+    document.querySelectorAll(".bento-card").forEach((card) => {
+      card.addEventListener("mousemove", (e) => {
+        const rect = card.getBoundingClientRect();
+        card.style.setProperty("--mx", `${e.clientX - rect.left}px`);
+        card.style.setProperty("--my", `${e.clientY - rect.top}px`);
+      });
+    });
+
+    if ("IntersectionObserver" in window) {
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("visible");
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12 });
+
+      document.querySelectorAll(".reveal").forEach((el) => observer.observe(el));
+    } else {
+      document.querySelectorAll(".reveal").forEach((el) => el.classList.add("visible"));
+    }
   </script>
 </body>
 </html>
